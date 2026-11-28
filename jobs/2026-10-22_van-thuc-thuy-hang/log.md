@@ -1,0 +1,40 @@
+# Nhật ký — Văn Thức - Thuý Hằng
+
+- 2026-10-22 10:28 · tạo job
+- 2026-10-22 10:28 · set sides = doi
+- 2026-10-22 10:28 · set info.groom = Văn Thức
+- 2026-10-22 10:28 · set info.bride = Thuý Hằng
+- 2026-10-22 10:28 · set info.groomParents = Ông Lê Xuân Miễn · Bà Nguyễn Thu Hằng
+- 2026-10-22 10:28 · set info.brideParents = Ông Nguyễn Văn Hải · Bà Nguyễn Thị Hiền
+- 2026-10-22 10:28 · set info.date = 2026-11-01
+- 2026-10-22 10:28 · set info.time = 16:00
+- 2026-10-22 10:28 · set info.mapUrl = https://maps.app.goo.gl/CiJvr3GybpCHSZT88
+- 2026-10-22 10:28 · set guests = false
+- 2026-10-22 10:28 · set music = giu-mau
+- 2026-10-22 10:28 · set gift = {"bank":"MB Bank","account":"0563266668","holder":"Nguyễn Thuý Hằng","qrImage":"input/qr-mb-thuy-hang.png"}
+- 2026-10-22 10:28 · set photos = {"count":5,"source":"Drive folder Hằng Thức PTS 1glQt16J9Gpa1rgwHSgYhgYceg0k-NcAQ","hero":"HIU02583.jpg","notes":"5 ảnh dọc: 02191 full studio vest đen, 02583 cận khoe nhẫn, 03368 vest trắng hoa, 03642 ngoài trời, 04081 cô dâu solo"}
+- 2026-10-22 10:28 · set sheetId = khach_41
+- 2026-10-22 10:45 · set info.groom = Lê Văn Thức
+- 2026-10-22 10:45 · set info.bride = Nguyễn Thuý Hằng
+- 2026-10-22 10:45 · set info.venue = Tư gia nhà trai
+- 2026-10-22 10:45 · set info.address = Kiêu Kỵ, Gia Lâm, Hà Nội
+- 2026-10-22 10:45 · set info.groomAddress = Kiêu Kỵ, Gia Lâm, Hà Nội
+- 2026-10-22 10:45 · set info.brideAddress = Ngọc Hạ, Khoái Châu, Hưng Yên
+- 2026-10-22 10:45 · set info.lunarDate = 23/09 Bính Ngọ
+- 2026-10-22 10:45 · trạng thái → dang-lam — đã chốt: hạn chế ảnh 02583+03642, còn lại theo đề xuất
+- 2026-10-22 10:45 · xong bước `clone:main` — #269 Thiệp Cưới Hồng Tro Flat-lay — Phong Bì Hoa Khô → ./products/Invitation/Wedding/khach_van-thuc-thuy-hang/
+- 2026-10-22 10:45 · chuyển 5 ảnh → ./products/Invitation/Wedding/khach_van-thuc-thuy-hang/photos (bảng tra: photos.md)
+- 2026-10-22 10:47 · xong bước `og-cover:main` — ./products/Invitation/Wedding/khach_van-thuc-thuy-hang/og-cover.jpg
+- 2026-10-22 10:47 · xong bước `shortlink:main` — https://templexa.vn/wedding/van-thuc-thuy-hang/
+- 2026-10-22 10:47 · xong bước `shoot:main` — cover.webp, open.webp, sec-1.webp
+- 2026-10-22 10:48 · xong bước `catalog:main` — #341 gắn dưới mẫu #269
+- 2026-10-22 10:54 · trạng thái → cho-duyet — đã gửi link preview job-van-thuc-thuy-hang.templexa.pages.dev, chờ user duyệt trước khi lên production
+- 2026-10-22 11:00 · xong bước `og-cover:main` — ./products/Invitation/Wedding/khach_van-thuc-thuy-hang/og-cover.jpg
+- 2026-10-22 11:01 · xong bước `og-cover:main` — ./products/Invitation/Wedding/khach_van-thuc-thuy-hang/og-cover.jpg
+- 2026-10-22 11:03 · xong bước `og-cover:main` — ./products/Invitation/Wedding/khach_van-thuc-thuy-hang/og-cover.jpg
+- 2026-10-22 11:03 · xong bước `shortlink:main` — https://templexa.vn/wedding/van-thuc-thuy-hang/
+- 2026-10-22 11:07 · trạng thái → xong — đã lên templexa.vn: https://templexa.vn/wedding/van-thuc-thuy-hang/
+- 2026-10-22 13:52 · xong bước `shoot:main` — cover.webp, open.webp, sec-1.webp
+- 2026-10-22 13:52 · trạng thái → sua — sửa 22/10·1: bỏ đen trắng ảnh hero
+- 2026-10-22 13:53 · trạng thái → cho-duyet — preview sửa hero ảnh màu, chờ lệnh deploy
+- 2026-10-22 13:57 · trạng thái → xong — đã deploy production sửa hero ảnh màu (22/10·1)

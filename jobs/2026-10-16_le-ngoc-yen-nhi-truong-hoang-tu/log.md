@@ -1,0 +1,50 @@
+# Nhật ký — Lê Ngọc Yến Nhi - Trương Hoàng Tú
+
+- 2026-10-16 15:54 · tạo job
+- 2026-10-16 15:54 · set sides = rieng-2-nha
+- 2026-10-16 15:54 · set info.bride = Lê Ngọc Yến Nhi
+- 2026-10-16 15:54 · set info.groom = Trương Hoàng Tú
+- 2026-10-16 15:54 · set info.brideParents = Ông Lê Quốc Tuấn · Bà Đinh Lý Hoài Thu
+- 2026-10-16 15:54 · set info.brideAddress = 1/2/1 Sơn Kỳ, Phường Tân Sơn Nhì, Tp Hồ Chí Minh
+- 2026-10-16 15:54 · set info.groomParents = Ông Lương Quốc Thống · Bà Trương Thị Bích Hoa
+- 2026-10-16 15:54 · set info.groomAddress = Kề 118/17 Minh Mạng, Phường Đô Vinh, Tp Khánh Hoà
+- 2026-10-16 16:02 · set sheetId = khach_38
+- 2026-10-16 16:02 · set guests = false
+- 2026-10-16 16:02 · set music = giu-mau
+- 2026-10-16 16:02 · set gift = {"bank":"Techcombank","account":"19034857733013","holder":"LE NGOC YEN NHI","qr":"input/qr-mung-cuoi-nha-gai.png","note":"dung-chung-2-nha"}
+- 2026-10-16 16:02 · set info.mapUrlNhaGai = https://maps.app.goo.gl/WfiJDB199q62uSXh8
+- 2026-10-16 16:02 · set info.mapUrlNhaTrai = false
+- 2026-10-16 16:05 · set info.date = 2 thiệp riêng — nhà gái 27/11/2026, nhà trai 29/11/2026 (xem info.leNhaGai/info.leNhaTrai)
+- 2026-10-16 16:05 · set info.time = nhà gái lễ 09:00 tiệc 18:00 · nhà trai lễ 09:30 tiệc 18:00
+- 2026-10-16 16:05 · set info.venue = nhà gái: Diamond Place / nhà trai: Hera palace (xem chi tiết từng bên)
+- 2026-10-16 16:05 · set info.mapUrl = https://maps.app.goo.gl/WfiJDB199q62uSXh8 (nhà gái)
+- 2026-10-16 16:05 · set info.leNhaGai = Lễ vu quy · 09:00 · Thứ Sáu 27/11/2026 (19/10 Bính Ngọ) · 1/2/1 Sơn Kỳ, Phường Tân Sơn Nhì, Tp Hồ Chí Minh
+- 2026-10-16 16:05 · set info.tiecNhaGai = 18:00 · Thứ Sáu 27/11/2026 (19/10 Bính Ngọ) · Nhà hàng Diamond Place, Sảnh Sapphire (tầng trệt), 15A Hồ Văn Huê, Phường Đức Nhuận, Tp Hồ Chí Minh
+- 2026-10-16 16:05 · set info.leNhaTrai = Lễ thành hôn · 09:30 · Chủ nhật 29/11/2026 (21/10 Bính Ngọ) · Kề 118/17 Minh Mạng, Phường Đô Vinh, Tp Khánh Hoà
+- 2026-10-16 16:05 · set info.tiecNhaTrai = 18:00 · Chủ nhật 29/11/2026 (21/10 Bính Ngọ) · Nhà Hàng Hera palace, Sảnh Golden, 304 Hoàng Diệu, Phường Phủ Hà, Tp Khánh Hoà
+- 2026-10-16 16:05 · set photos = {"hero":"photos/anh_14.webp","bride":"photos/anh_1.webp","groom":"photos/anh_22.webp"}
+- 2026-10-16 16:05 · trạng thái → dang-lam — đủ thông tin, bắt đầu dựng 2 thiệp
+- 2026-10-16 16:06 · xong bước `clone:nha-gai` — #184 Thiệp Cưới Modern Romantic (3 màu) → ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-gai/
+- 2026-10-16 16:06 · xong bước `clone:nha-trai` — #184 Thiệp Cưới Modern Romantic (3 màu) → ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-trai/
+- 2026-10-16 16:06 · chuyển 35 ảnh → ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-gai/photos (bảng tra: photos.md)
+- 2026-10-16 16:07 · chuyển 35 ảnh → ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-trai/photos (bảng tra: photos.md)
+- 2026-10-16 16:07 · chuyển 1 ảnh → ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-gai/photos (bảng tra: photos.md)
+- 2026-10-16 16:07 · chuyển 1 ảnh → ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-trai/photos (bảng tra: photos.md)
+- 2026-10-16 16:09 · xong bước `shoot:nha-gai` — cover.webp, open.webp, sec-1.webp
+- 2026-10-16 16:09 · xong bước `shoot:nha-trai` — cover.webp, open.webp, sec-1.webp
+- 2026-10-16 16:09 · xong bước `shoot:nha-gai` — cover.webp, open.webp, sec-1.webp
+- 2026-10-16 16:12 · xong bước `shoot:nha-gai` — cover.webp, open.webp, sec-1.webp
+- 2026-10-16 16:12 · xong bước `shoot:nha-trai` — cover.webp, open.webp, sec-1.webp
+- 2026-10-16 16:14 · xong bước `shortlink:nha-gai` — https://templexa.vn/wedding/le-ngoc-yen-nhi-truong-hoang-tu-nha-gai/
+- 2026-10-16 16:14 · xong bước `shortlink:nha-trai` — https://templexa.vn/wedding/le-ngoc-yen-nhi-truong-hoang-tu-nha-trai/
+- 2026-10-16 16:14 · xong bước `og-cover:nha-gai` — ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-gai/og-cover.jpg
+- 2026-10-16 16:14 · xong bước `og-cover:nha-trai` — ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-trai/og-cover.jpg
+- 2026-10-16 16:14 · xong bước `og-cover:nha-gai` — ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-gai/og-cover.jpg
+- 2026-10-16 16:14 · xong bước `og-cover:nha-trai` — ./products/Invitation/Wedding/khach_le-ngoc-yen-nhi-truong-hoang-tu-nha-trai/og-cover.jpg
+- 2026-10-16 16:17 · set notes.tien_do = "Đã dựng xong 2 thiệp từ mẫu 184, đã đấu sheet khach_38, QR, bản đồ. Đang deploy preview lần 2 (shortlink + og-cover)."
+- 2026-10-16 16:24 · trạng thái → cho-duyet — đã deploy preview, chờ duyệt
+- 2026-10-16 16:49 · trạng thái → sua — khách góp ý 3 điểm, sửa cả 2 thiệp
+- 2026-10-16 17:08 · xong bước `shortlink:nha-gai` — https://templexa.vn/wedding/yen-nhi-hoang-tu/
+- 2026-10-16 17:08 · xong bước `shortlink:nha-trai` — https://templexa.vn/wedding/hoang-tu-yen-nhi/
+- 2026-10-16 17:09 · trạng thái → sua — khách góp ý strip lần 2
+- 2026-10-16 17:43 · trạng thái → xong — đã deploy production

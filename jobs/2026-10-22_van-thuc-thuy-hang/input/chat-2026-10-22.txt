@@ -1,0 +1,15 @@
+Khách mới: Thuý Hằng
+Clone mẫu https://templexa.vn/preview?id=269
+Ảnh: https://drive.google.com/drive/folders/1glQt16J9Gpa1rgwHSgYhgYceg0k-NcAQ (folder "Hằng Thức PTS", 5 ảnh)
+QR: ảnh gửi kèm (MB Bank, NGUYEN THUY HANG, 0563266668 — đã giải mã QR khớp, nội dung CK mặc định "VANTHUC")
+Maps chỉ đường: https://maps.app.goo.gl/CiJvr3GybpCHSZT88 -> tọa độ 20.9673138,105.9501953 (Kiêu Kỵ, Gia Lâm)
+Thông tin:
+- Văn Thức & Thuý Hằng
+- Bữa cơm thân mật lúc 16h ngày 1/11/2026 (Chủ Nhật) tức 23/9 âm lịch năm Bính Ngọ (đã verify âm lịch đúng)
+- Nhà trai: ông Lê Xuân Miễn, bà Nguyễn Thu Hằng (Kiêu Kỵ, Gia Lâm, Hà Nội)
+- Nhà gái: ông Nguyễn Văn Hải, bà Nguyễn Thị Hiền (Ngọc Hạ, Khoái Châu, Hưng Yên)
+- Bỏ phần trang phục (dresscode) và phần love story
+- Giờ đón khách 15h, khai tiệc 16h
+- Ngày 2/11/2026 là cưới chính -> màn hero ghi ngày 2/11; mời tiệc các thứ thì 1/11
+- Folder ngắn: van-thuc-thuy-hang
+- Tạo sheet_id mới (tiếp theo khach_40 -> khach_41), thêm 1 dòng vào tab "khách hàng", tạo 1 file mới "Gửi khách" trong folder share khách

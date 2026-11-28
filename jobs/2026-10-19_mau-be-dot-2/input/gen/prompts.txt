@@ -1,0 +1,26 @@
+#306 — Sinh Nhật Bé Chuột "Đèn Lồng Trăng Rằm"
+BÌA (be-chuot-anh-bia): Vertical watercolor storybook illustration (portrait 9:16) for a Vietnamese baby first-birthday invitation cover. A cute chubby 1-year-old Vietnamese baby girl with black hair in two small buns, wearing a festive red ao dai with gold trim, sitting happily and holding a glowing red paper lantern. Night sky, one big warm golden full moon behind her, several small glowing paper lanterns floating upward, soft stars. Palette: deep midnight blue night sky, warm gold moonlight, red and gold lanterns. Soft watercolor texture. No text.
+MASCOT (chuot-con-den-long, nền #00FF00 2048x2048 -> cut-icons --tol 60): One single cute cartoon baby rat mascot: chubby grey baby rat with big friendly eyes, rosy cheeks, wearing a tiny red Vietnamese ao dai, hugging a glowing red paper lantern. Soft rounded 3D render. Centered, 12% margins. Flat pure chroma green #00FF00 background, no gradient, no shadow, no text.
+Nhạc: nhac-vui.mp3 (tự sinh bằng gen_music.py — music box arpeggio, C-Am-F-G).
+Ngày âm tính bằng lunar.py (thuật toán Hồ Ngọc Đức, UTC+7). Sinh 14.12.2025 -> 21/11 Tân Sửu; tiệc 13.12.2026 -> 01/11 Nhâm Dần.
+
+# HƯỚNG MỚI (user 19/10 14:33): 12 CUNG HOÀNG ĐẠO phương Tây, KHÔNG phải 12 con giáp. #306 giữ public làm mẫu bonus.
+# Phong cách: phương Tây, TƯƠI SÁNG, TRỪU TƯỢNG HOÁ biểu tượng cung (không mascot hoạt hình).
+# Font heading: Playfair Display (đã verify dấu TV qua screenshot: ễ ử ậ ọ đều chuẩn). Body Nunito, hand Patrick Hand.
+# LỖI ĐÃ SỬA trong lunar.py: tên năm âm sai (CAN[(ly+6)%10] -> CAN[ly%10]; CHI[(ly+8)%12] -> CHI[ly%12] với mảng CHI bắt đầu từ Thân). #306 đã sửa: sinh 14.12.2025 -> 21/11 Ất Tỵ; tiệc 13.12.2026 -> 01/11 Bính Ngọ.
+# Ngày demo: bé đúng cung của mẫu, tiệc = sinh nhật 1 tuổi của bé (vượt khung 12/2026-01/2027 ban đầu).
+
+#307 — Thôi Nôi Bạch Dương "Ngọn Lửa Nhỏ" (♈, nguyên tố Lửa)
+BÌA (be-bach-duong-truu-tuong): Bright elegant vertical watercolor (9:16). 1-year-old Vietnamese baby boy, cream linen outfit, golden morning sunlight, bright airy meadow. Sky: thin delicate gold constellation lines connecting small stars + large subtle translucent Aries glyph shimmering. Ivory/champagne/gold palette. No animals, no cartoon, no text.
+HIỆU ỨNG: bụi vàng bay (canvas), biểu tượng ♈ vẽ bằng SVG stroke-draw trên phong bì, chòm sao Bạch Dương nhấp nháy (Hamal, Sheratan), shimmer chữ.
+Demo: Nguyễn Gia Huy (Bé Lửa), sinh 10.04.2026 (19/2 Bính Ngọ), tiệc 10.04.2027 (30/2 Đinh Mùi), Sân vườn Hoàng Hôn 78 Võ Văn Tần Q3.
+
+#308-311 (user 19/10 14:39: oke #307; làm các cung tháng 9-12 trước; ĐỔI STYLE mỗi mẫu khác hẳn; nhạc dùng thư viện shared/music)
+# Nhạc thư viện 3-4MB quá nặng -> cắt 60s 56kbps (~420-460KB): nhac-hpbd-60s.mp3 (happy-birthday-en), nhac-sinhnhat-remix-60s.mp3.
+# Code sinh bằng gen_4tpl.py + gen_4tpl_part2.py (boilerplate chung + theme riêng).
+#308 Xử Nữ ♍ "Khu Vườn Tinh Khôi": sage/ivory, Playfair, cánh hoa rơi canvas, album scroll-snap ngang. Demo: Đỗ Ngọc Diệp (Bé Hoa) sinh 10.09.2026 (25/7 Bính Ngọ), tiệc 10.09.2027 (6/8 Đinh Mùi), Vườn hoa Đà Lạt.
+#309 Thiên Bình ♎ "Nhịp Cân Bằng": blush minimal, Cormorant Garamond (đã verify dấu TV qua screenshot), lông vũ bay canvas, khung viền đôi mảnh. Demo: Vũ Thiên An (Bé Cân) sinh 12.10.2026 (27/8 Bính Ngọ), tiệc 12.10.2027 (8/9 Đinh Mùi), Cafe Cân Bằng 36 Hồ Tùng Mậu HN.
+#310 Bọ Cạp ♏ "Huyền Bí": teal đêm rực rỡ + chữ champagne, sao băng canvas, glyph phát sáng. Demo: Trần Đăng Khoa (Bé Sao) sinh 05.11.2026 (22/9 Bính Ngọ), tiệc 05.11.2027 (3/10 Đinh Mùi), Rooftop Ngắm Sao Huế.
+#311 Nhân Mã ♐ "Mũi Tên Bay": sky/terracotta, vệt tên lửa canvas, section chéo năng động, card xoay nhẹ. Demo: Lê Minh Khang (Bé Tít) sinh 10.12.2026 (27/10 Bính Ngọ), tiệc 10.12.2027 (8/11 Đinh Mùi), Đồi Thông Tam Đảo.
+# LƯU Ý: catalog.js cấp id theo max+1 -> 4 mẫu nhận id 308-311 (không phải 312-315 như dự kiến); đã đổi tên thư mục gen_30x cho khớp id + sửa path trong data.js bằng script (7 chỗ/mẫu), rebuild products/landing/sitemap.
+# Còn lại: 312 Ma Kết, 313 Bảo Bình, 314 Song Ngư, 315 Kim Ngưu, 316 Song Tử, 317 Cự Giải, 318 Sư Tử.

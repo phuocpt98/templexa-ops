@@ -1,0 +1,46 @@
+{
+  "customer": "le-bich-thuy-tran-dai-vu",
+  "slug": "le-bich-thuy-tran-dai-vu",
+  "kind": null,
+  "occasion": null,
+  "mode": null,
+  "from": 198,
+  "sides": null,
+  "deadline": null,
+  "status": "cho-duyet",
+  "waitingFor": "đã lên production, chờ khách duyệt",
+  "info": {},
+  "photos": null,
+  "music": null,
+  "gift": null,
+  "guests": null,
+  "sheetId": null,
+  "showInCatalog": true,
+  "cards": [
+    {
+      "key": "main",
+      "label": "",
+      "from": 198,
+      "folder": "./products/Invitation/Wedding/khach_dai-vu-bich-thuy/",
+      "entry": "index.html",
+      "photoDir": "photos",
+      "share": {
+        "title": "Trần Đại Vũ & Lê Bích Thuỷ — Thiệp Cưới",
+        "description": "Trân trọng kính mời dự tiệc cưới 25/10/2026 tại Công Viên Yên Sở, Hà Nội"
+      },
+      "shortlink": {
+        "type": "wedding",
+        "slug": "dai-vu-bich-thuy",
+        "url": "https://templexa.vn/wedding/dai-vu-bich-thuy/"
+      }
+    }
+  ],
+  "steps": {
+    "clone:main": "2026-10-16 21:03",
+    "shortlink:main": "2026-10-16 21:07",
+    "og-cover:main": "2026-10-16 21:07"
+  },
+  "createdAt": "2026-10-16 20:59",
+  "id": "2026-10-16_le-bich-thuy-tran-dai-vu",
+  "updatedAt": "2026-10-16 21:59"
+}

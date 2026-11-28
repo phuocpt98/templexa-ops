@@ -1,0 +1,24 @@
+306 sinh 2025-12-14 Chủ Nhật -> âm 21/11 Tân Sửu | tiệc 2026-12-13 Chủ Nhật -> âm 1/11 Nhâm Dần
+307 sinh 2025-12-20 Thứ Bảy -> âm 27/11 Tân Sửu | tiệc 2026-12-20 Chủ Nhật -> âm 8/11 Nhâm Dần
+308 sinh 2026-11-22 Chủ Nhật -> âm 9/10 Nhâm Dần | tiệc 2026-12-21 Thứ Hai -> âm 9/11 Nhâm Dần
+309 sinh 2026-12-05 Thứ Bảy -> âm 22/10 Nhâm Dần | tiệc 2027-01-03 Chủ Nhật -> âm 22/11 Nhâm Dần
+310 sinh 2026-01-10 Thứ Bảy -> âm 18/11 Tân Sửu | tiệc 2027-01-10 Chủ Nhật -> âm 29/11 Nhâm Dần
+311 sinh 2025-12-28 Chủ Nhật -> âm 5/11 nhuận Tân Sửu | tiệc 2026-12-27 Chủ Nhật -> âm 15/11 Nhâm Dần
+312 sinh 2025-12-06 Thứ Bảy -> âm 13/11 Tân Sửu | tiệc 2026-12-06 Chủ Nhật -> âm 23/10 Nhâm Dần
+313 sinh 2026-11-28 Thứ Bảy -> âm 15/10 Nhâm Dần | tiệc 2026-12-27 Chủ Nhật -> âm 15/11 Nhâm Dần
+314 sinh 2026-01-16 Thứ Sáu -> âm 24/11 Tân Sửu | tiệc 2027-01-16 Thứ Bảy -> âm 5/12 Nhâm Dần
+315 sinh 2026-01-24 Thứ Bảy -> âm 2/12 Tân Sửu | tiệc 2027-01-24 Chủ Nhật -> âm 13/12 Nhâm Dần
+316 sinh 2026-12-15 Thứ Ba -> âm 3/11 Nhâm Dần | tiệc 2027-01-16 Thứ Bảy -> âm 5/12 Nhâm Dần
+317 sinh 2026-01-09 Thứ Sáu -> âm 17/11 Tân Sửu | tiệc 2027-01-09 Thứ Bảy -> âm 28/11 Nhâm Dần
+307|10.04.2026|Thứ Sáu|19/2 năm Nhâm Dần|10.04.2027|Thứ Bảy|30/2 năm Quý Mão
+308|05.05.2026|Thứ Ba|15/3 năm Nhâm Dần|05.05.2027|Thứ Tư|25/3 năm Quý Mão
+309|08.06.2026|Thứ Hai|19/4 năm Nhâm Dần|08.06.2027|Thứ Ba|30/4 năm Quý Mão
+310|12.07.2026|Chủ Nhật|24/5 năm Nhâm Dần|12.07.2027|Thứ Hai|5/6 năm Quý Mão
+311|15.08.2026|Thứ Bảy|28/6 năm Nhâm Dần|15.08.2027|Chủ Nhật|9/7 năm Quý Mão
+312|10.09.2026|Thứ Năm|25/7 năm Nhâm Dần|10.09.2027|Thứ Sáu|6/8 năm Quý Mão
+313|12.10.2026|Thứ Hai|27/8 năm Nhâm Dần|12.10.2027|Thứ Ba|8/9 năm Quý Mão
+314|05.11.2026|Thứ Năm|22/9 năm Nhâm Dần|05.11.2027|Thứ Sáu|3/10 năm Quý Mão
+315|10.12.2026|Thứ Năm|27/10 năm Nhâm Dần|10.12.2027|Thứ Sáu|8/11 năm Quý Mão
+316|08.01.2026|Thứ Năm|16/11 năm Tân Sửu|08.01.2027|Thứ Sáu|27/11 năm Nhâm Dần
+317|02.02.2026|Thứ Hai|11/12 năm Tân Sửu|02.02.2027|Thứ Ba|22/12 năm Nhâm Dần
+318|08.03.2026|Chủ Nhật|16/1 năm Nhâm Dần|08.03.2027|Thứ Hai|27/1 năm Quý Mão

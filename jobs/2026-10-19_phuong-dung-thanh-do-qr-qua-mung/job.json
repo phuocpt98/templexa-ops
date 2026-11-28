@@ -1,0 +1,42 @@
+{
+  "customer": "Phương Dung & Thành Đô",
+  "slug": "phuong-dung-thanh-do-qr-qua-mung",
+  "kind": "wedding",
+  "occasion": "wedding",
+  "mode": "edit",
+  "from": null,
+  "sides": null,
+  "deadline": null,
+  "status": "xong",
+  "waitingFor": "Đã deploy production: thêm section Gửi Quà Mừng (nút hộp quà → popup QR Vietcombank 0881000465448 VO THANH DO + nút sao chép STK), đã bỏ đoạn chữ giới thiệu theo yêu cầu 19/10. Live: https://templexa.vn/wedding/phuong-dung-thanh-do/",
+  "info": {
+    "bride": "Phương Dung",
+    "groom": "Thành Đô",
+    "link": "https://templexa.vn/wedding/phuong-dung-thanh-do/",
+    "cardDir": "products/Invitation/Wedding/khach_phuong-dung-thanh-do",
+    "task": "Thêm phần QR chuyển khoản: icon hộp quà (Gửi quà mừng) → bấm vào hiện popup mã QR Vietcombank 0881000465448 VO THANH DO"
+  },
+  "photos": null,
+  "music": null,
+  "gift": null,
+  "guests": null,
+  "sheetId": null,
+  "showInCatalog": true,
+  "cards": [
+    {
+      "key": "main",
+      "label": "Phương Dung & Thành Đô",
+      "folder": "products/Invitation/Wedding/khach_phuong-dung-thanh-do",
+      "entryId": "wedding/phuong-dung-thanh-do/index.html",
+      "shortlink": {
+        "type": "wedding",
+        "slug": "phuong-dung-thanh-do",
+        "url": "https://templexa.vn/wedding/phuong-dung-thanh-do/"
+      }
+    }
+  ],
+  "steps": {},
+  "createdAt": "2026-10-19 11:11",
+  "id": "2026-10-19_phuong-dung-thanh-do-qr-qua-mung",
+  "updatedAt": "2026-10-19 11:22"
+}

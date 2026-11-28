@@ -1,0 +1,72 @@
+{
+  "customer": "Văn Thức - Thuý Hằng",
+  "slug": "van-thuc-thuy-hang",
+  "kind": "wedding",
+  "occasion": "wedding",
+  "mode": "clone",
+  "from": 269,
+  "sides": "doi",
+  "deadline": null,
+  "status": "xong",
+  "waitingFor": "đã deploy production sửa hero ảnh màu (22/10·1)",
+  "info": {
+    "groom": "Lê Văn Thức",
+    "bride": "Nguyễn Thuý Hằng",
+    "groomParents": "Ông Lê Xuân Miễn · Bà Nguyễn Thu Hằng",
+    "brideParents": "Ông Nguyễn Văn Hải · Bà Nguyễn Thị Hiền",
+    "date": "2026-11-01",
+    "time": "16:00",
+    "mapUrl": "https://maps.app.goo.gl/CiJvr3GybpCHSZT88",
+    "venue": "Tư gia nhà trai",
+    "address": "Kiêu Kỵ, Gia Lâm, Hà Nội",
+    "groomAddress": "Kiêu Kỵ, Gia Lâm, Hà Nội",
+    "brideAddress": "Ngọc Hạ, Khoái Châu, Hưng Yên",
+    "lunarDate": "23/09 Bính Ngọ"
+  },
+  "photos": {
+    "count": 5,
+    "source": "Drive folder Hằng Thức PTS 1glQt16J9Gpa1rgwHSgYhgYceg0k-NcAQ",
+    "hero": "HIU02583.jpg",
+    "notes": "5 ảnh dọc: 02191 full studio vest đen, 02583 cận khoe nhẫn, 03368 vest trắng hoa, 03642 ngoài trời, 04081 cô dâu solo"
+  },
+  "music": "giu-mau",
+  "gift": {
+    "bank": "MB Bank",
+    "account": "0563266668",
+    "holder": "Nguyễn Thuý Hằng",
+    "qrImage": "input/qr-mb-thuy-hang.png"
+  },
+  "guests": false,
+  "sheetId": "khach_41",
+  "showInCatalog": true,
+  "cards": [
+    {
+      "key": "main",
+      "label": "",
+      "from": 269,
+      "folder": "./products/Invitation/Wedding/khach_van-thuc-thuy-hang/",
+      "entry": "index.html",
+      "photoDir": "photos",
+      "share": {
+        "title": "Văn Thức & Thuý Hằng — Thiệp Cưới",
+        "description": "Trân trọng kính mời dự bữa cơm thân mật 01/11/2026 tại Kiêu Kỵ, Gia Lâm, Hà Nội"
+      },
+      "shortlink": {
+        "type": "wedding",
+        "slug": "van-thuc-thuy-hang",
+        "url": "https://templexa.vn/wedding/van-thuc-thuy-hang/"
+      },
+      "entryId": 341
+    }
+  ],
+  "steps": {
+    "clone:main": "2026-10-22 10:45",
+    "og-cover:main": "2026-10-22 11:03",
+    "shortlink:main": "2026-10-22 11:03",
+    "shoot:main": "2026-10-22 13:52",
+    "catalog:main": "2026-10-22 10:48"
+  },
+  "createdAt": "2026-10-22 10:28",
+  "id": "2026-10-22_van-thuc-thuy-hang",
+  "updatedAt": "2026-10-22 13:57"
+}

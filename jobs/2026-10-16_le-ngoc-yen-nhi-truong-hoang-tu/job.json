@@ -1,0 +1,98 @@
+{
+  "customer": "Lê Ngọc Yến Nhi - Trương Hoàng Tú",
+  "slug": "le-ngoc-yen-nhi-truong-hoang-tu",
+  "kind": "wedding",
+  "occasion": "wedding",
+  "mode": "clone",
+  "from": 184,
+  "sides": "rieng-2-nha",
+  "deadline": null,
+  "status": "xong",
+  "waitingFor": "đã deploy production",
+  "info": {
+    "bride": "Lê Ngọc Yến Nhi",
+    "groom": "Trương Hoàng Tú",
+    "brideParents": "Ông Lê Quốc Tuấn · Bà Đinh Lý Hoài Thu",
+    "brideAddress": "1/2/1 Sơn Kỳ, Phường Tân Sơn Nhì, Tp Hồ Chí Minh",
+    "groomParents": "Ông Lương Quốc Thống · Bà Trương Thị Bích Hoa",
+    "groomAddress": "Kề 118/17 Minh Mạng, Phường Đô Vinh, Tp Khánh Hoà",
+    "mapUrlNhaGai": "https://maps.app.goo.gl/WfiJDB199q62uSXh8",
+    "mapUrlNhaTrai": false,
+    "date": "2 thiệp riêng — nhà gái 27/11/2026, nhà trai 29/11/2026 (xem info.leNhaGai/info.leNhaTrai)",
+    "time": "nhà gái lễ 09:00 tiệc 18:00 · nhà trai lễ 09:30 tiệc 18:00",
+    "venue": "nhà gái: Diamond Place / nhà trai: Hera palace (xem chi tiết từng bên)",
+    "mapUrl": "https://maps.app.goo.gl/WfiJDB199q62uSXh8 (nhà gái)",
+    "leNhaGai": "Lễ vu quy · 09:00 · Thứ Sáu 27/11/2026 (19/10 Bính Ngọ) · 1/2/1 Sơn Kỳ, Phường Tân Sơn Nhì, Tp Hồ Chí Minh",
+    "tiecNhaGai": "18:00 · Thứ Sáu 27/11/2026 (19/10 Bính Ngọ) · Nhà hàng Diamond Place, Sảnh Sapphire (tầng trệt), 15A Hồ Văn Huê, Phường Đức Nhuận, Tp Hồ Chí Minh",
+    "leNhaTrai": "Lễ thành hôn · 09:30 · Chủ nhật 29/11/2026 (21/10 Bính Ngọ) · Kề 118/17 Minh Mạng, Phường Đô Vinh, Tp Khánh Hoà",
+    "tiecNhaTrai": "18:00 · Chủ nhật 29/11/2026 (21/10 Bính Ngọ) · Nhà Hàng Hera palace, Sảnh Golden, 304 Hoàng Diệu, Phường Phủ Hà, Tp Khánh Hoà"
+  },
+  "photos": {
+    "hero": "photos/anh_14.webp",
+    "bride": "photos/anh_1.webp",
+    "groom": "photos/anh_22.webp"
+  },
+  "music": "giu-mau",
+  "gift": {
+    "bank": "Techcombank",
+    "account": "19034857733013",
+    "holder": "LE NGOC YEN NHI",
+    "qr": "input/qr-mung-cuoi-nha-gai.png",
+    "note": "dung-chung-2-nha"
+  },
+  "guests": false,
+  "sheetId": "khach_38",
+  "showInCatalog": true,
+  "cards": [
+    {
+      "key": "nha-gai",
+      "label": "Nhà gái",
+      "from": 184,
+      "folder": "./products/Invitation/Wedding/khach_yen-nhi-hoang-tu/",
+      "entry": "code.html",
+      "photoDir": "photos",
+      "share": {
+        "title": "Yến Nhi & Hoàng Tú — Thiệp Cưới Nhà Gái",
+        "description": "Trân trọng kính mời dự lễ vu quy và tiệc cưới 27/11/2026 tại Nhà hàng Diamond Place, TP.HCM"
+      },
+      "shortlink": {
+        "type": "wedding",
+        "slug": "yen-nhi-hoang-tu",
+        "url": "https://templexa.vn/wedding/yen-nhi-hoang-tu/"
+      }
+    },
+    {
+      "key": "nha-trai",
+      "label": "Nhà trai",
+      "from": 184,
+      "folder": "./products/Invitation/Wedding/khach_hoang-tu-yen-nhi/",
+      "entry": "code.html",
+      "photoDir": "photos",
+      "share": {
+        "title": "Hoàng Tú & Yến Nhi — Thiệp Cưới Nhà Trai",
+        "description": "Trân trọng kính mời dự lễ thành hôn và tiệc cưới 29/11/2026 tại Nhà hàng Hera Palace, Phan Rang"
+      },
+      "shortlink": {
+        "type": "wedding",
+        "slug": "hoang-tu-yen-nhi",
+        "url": "https://templexa.vn/wedding/hoang-tu-yen-nhi/"
+      }
+    }
+  ],
+  "steps": {
+    "clone:nha-gai": "2026-10-16 16:06",
+    "clone:nha-trai": "2026-10-16 16:06",
+    "shoot:nha-gai": "2026-10-16 16:12",
+    "shoot:nha-trai": "2026-10-16 16:12",
+    "shortlink:nha-gai": "2026-10-16 17:08",
+    "shortlink:nha-trai": "2026-10-16 17:08",
+    "og-cover:nha-gai": "2026-10-16 16:14",
+    "og-cover:nha-trai": "2026-10-16 16:14"
+  },
+  "createdAt": "2026-10-16 15:54",
+  "id": "2026-10-16_le-ngoc-yen-nhi-truong-hoang-tu",
+  "updatedAt": "2026-10-16 17:43",
+  "notes": {
+    "tien_do": "Đã dựng xong 2 thiệp từ mẫu 184, đã đấu sheet khach_38, QR, bản đồ. Đang deploy preview lần 2 (shortlink + og-cover)."
+  }
+}

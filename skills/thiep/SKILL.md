@@ -36,7 +36,7 @@ Mục tiêu: **giữ nguyên thiết kế**, chỉ thay nội dung + ảnh. Khô
    | Bố mẹ | Chỉ "Ông … / Bà …" — KHÔNG thêm "Thân phụ/Thân mẫu" vì đã có nhãn Nhà trai/Nhà gái |
    | Mẫu có tên random | Mẫu gen đôi khi lấy tên từ `shared/wedding/names.js` — thiệp khách phải **ghi cứng** tên khách, bỏ đoạn random |
 3. **Thay ảnh** — `clone.js` đã in danh sách ảnh mẫu đang dùng. Thay từng chỗ bằng `photos/anh_N.webp`, cả trong CSS `url(...)`. Ảnh dọc cắt khung ngang → đặt `object-position: center 20%…35%` theo vị trí mặt (xem ảnh). Thiếu ảnh → dùng lặp ảnh đẹp nhất, **không** để ảnh người mẫu.
-4. **Nhạc** — `music="giu-mau"` thì giữ; đổi bài thì chọn trong `Templexa/products/shared/music/<thể loại>/` (đường dẫn `../../../shared/music/...`).
+4. **Nhạc** — `music="giu-mau"` thì giữ; đổi bài thì chọn trong `Templexa/products/shared/music/<thể loại>/` (đường dẫn `../../../shared/music/...`). User gửi link YouTube muốn làm nhạc thiệp → dùng skill `yt-mp3` (`skills/yt-mp3/SKILL.md`, script `scripts/get-music.sh`).
 5. **RSVP + lời chúc** — có `sheetId`: đảm bảo có `<script src="../../../shared/wedding/wishes-api.js"></script>`, hằng `SHEET = '<sheetId>'`, form gửi `sheetsAPI.post(SHEET, {A: tên, B: …})`, lời chúc đọc `sheetsAPI.get(SHEET)`. Chưa có (`false`) → để form chạy chế độ local của mẫu, ghi vào log "chờ sheetId".
 6. **QR mừng cưới** (`gift`): ảnh QR ngân hàng khách gửi → `photos/qr-mung-cuoi.webp`; hoặc ghi ngân hàng + số TK + tên chủ TK vào thẻ quà. Không có → ẩn cả section quà, đừng để số TK của mẫu.
 7. **Thiệp riêng 2 nhà** (`sides=rieng-2-nha`): 2 thư mục (key `nha-trai`, `nha-gai`) — khác nhau ở thứ tự tên (nhà nào đứng trước), địa chỉ, giờ lễ (Vu Quy / Thành Hôn), lời mời.
