@@ -55,7 +55,8 @@ function jobDir(id) { return path.join(JOBS_DIR, id); }
 function resolveJob(q) {
     if (!q) return null;
     if (fs.existsSync(path.join(jobDir(q), 'job.json'))) return q;
-    const key = slugify(q.replace(/^https?:\/\/[^/]+/, '').replace(/\/(index\.html)?$/, '').split('/').pop());
+    const key = slugify(q.replace(/^https?:\/\/[^/]+/, '').split(/[?#]/, 1)[0].replace(/\/(index\.html)?$/, '').split('/').pop());
+    if (!key) return null;
     const hits = listJobs().filter(j => [j.id, j.slug, slugify(j.customer || ''),
         ...(j.cards || []).flatMap(c => [c.shortlink?.slug, c.folder && path.basename(c.folder)])]
         .filter(Boolean).some(v => slugify(v) === key || slugify(v).includes(key)));

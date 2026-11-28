@@ -19,7 +19,7 @@ const fs = require('fs');
 const path = require('path');
 const C = require('./lib/core');
 
-const KINDS = ['wedding', 'event', 'birthday'];
+const { TYPES: KINDS, typeForOccasion } = require('./lib/card-links');
 const OCCASIONS = ['wedding', 'dam-ngo', 'an-hoi', 'birthday', 'thoi-noi', 'day-thang', 'graduation', 'anniversary', 'reunion', 'gio-to', 'confession', 'holiday', 'other'];
 const MODES = ['clone', 'new', 'edit'];
 
@@ -39,9 +39,11 @@ function cmdNew() {
     const id = C.today() + '_' + slug;
     if (fs.existsSync(C.jobDir(id))) C.die('Job đã tồn tại: ' + id);
     const occasion = opt.occasion || null;
+    const kind = typeForOccasion(occasion);
+    if (kind && opt.kind && opt.kind !== kind) C.die('Dịp "' + occasion + '" phải dùng loại ' + kind + '.');
     const j = {
         customer, slug,
-        kind: opt.kind || (occasion ? (['wedding', 'dam-ngo', 'an-hoi'].includes(occasion) ? 'wedding' : occasion === 'birthday' ? 'birthday' : 'event') : null),
+        kind: kind || opt.kind || null,
         occasion,
         mode: opt.mode || null,
         from: opt.from ? Number(opt.from) : null,
@@ -55,7 +57,7 @@ function cmdNew() {
         gift: null,                 // { bank, account, holder, qrImage } | false = không có
         guests: null,               // true (có danh sách ?id=) | false
         sheetId: null,              // "khach_37" | false = chưa có
-        showInCatalog: true,        // mặc định khoe thiệp — chỉ false khi chủ shop bảo ẩn
+        showInCatalog: null,        // chưa quyết định; chỉ thêm catalog khi được yêu cầu riêng
         cards: [],                  // mỗi thiệp: { key, label, from, folder, photoDir, entryId,
                                     //   share: {title, description}, shortlink: {type, slug, url} }
         steps: {},

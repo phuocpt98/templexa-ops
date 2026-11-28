@@ -22,7 +22,7 @@
 | 13 | sheet_id nhận RSVP / lời chúc | `sheetId="khach_38"` (chưa có → `false`, làm tiếp, bổ sung sau) |
 | 14 | Nhạc nền giữ mẫu hay đổi? | `music="giu-mau"` hoặc đường dẫn mp3 |
 | 15 | Hạn giao | `deadline=2026-10-30` |
-| — | Có khoe trên catalog? | **Không hỏi** — mặc định khoe. Chỉ khi chủ shop dặn ẩn: `showInCatalog=false` |
+| — | Có trưng bày trên catalog? | Không cần quyết định khi nhận đơn. Chỉ thêm nếu được yêu cầu riêng. Bàn giao link khách không làm thiệp xuất hiện trên catalog. |
 
 Ví dụ ghi nhiều câu một lúc:
 ```bash

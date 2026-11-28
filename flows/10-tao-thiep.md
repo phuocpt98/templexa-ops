@@ -36,10 +36,6 @@ node scripts/shoot.js <job> [--card <key>]
 ```
 **Mở xem** `shots/open.webp`, `cover.webp`, `sec-1.webp`: đúng tên, đúng ngày, ảnh không cắt mặt, chữ không tràn/xuống dòng giữa tên, không còn chữ/ảnh của mẫu gốc. Sai → sửa → chụp lại. Rồi chạy checklist cuối `skills/thiep/SKILL.md`.
 
-## Bước 5 — Commit + xem thử
-```bash
-cd Templexa && git add -A && git commit -m "<slug>: dựng thiệp" && npm run deploy && cd ..   # deploy tự pull → push → deploy
-```
-→ link xem thử `https://job-<slug>.templexa.pages.dev/products/Invitation/…/khach_<slug>/` — mở bằng trình duyệt kiểm thêm 1 lần trên điện thoại (chiều ngang 390px).
+## Bước 5 — Chuẩn bị bản đầy đủ để duyệt
 
-Tiếp: `30-xuat-ban.md`.
+Tiếp tục theo `30-xuat-ban.md`. Tạo ảnh share và đường tắt cho từng thiệp trước khi deploy. Bản duyệt dùng cùng đường dẫn ngắn với bản thật, chỉ khác tên miền. Không gửi URL trong `products/` cho người duyệt.

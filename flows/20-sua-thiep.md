@@ -26,8 +26,8 @@ File: products/Invitation/Other/khach_37_tot-nghiep-trang-trong/index.html
 ## Người sửa (Muse / Claude)
 1. Link trong đoạn dán → `node scripts/job.js find "<link>"` → ra job (chưa có job → tạo `--mode edit`, gắn thiệp theo flows/00).
 2. Dán nguyên các dòng `- [ ] …` vào cuối `jobs/<job>/feedback.md` → `node scripts/job.js status <job> sua`.
-3. `cd Templexa && git switch main && git pull && git switch -c job-<slug>-sua-<số>` (hoặc nhánh job cũ nếu chưa merge).
-4. Mỗi dòng: dòng `File:` = file cần sửa; `[...]` = vị trí (phần › selector, "thứ 3/8" = phần tử thứ 3 trong 8 cái khớp); `"..."` = chữ đang hiện; `ảnh:` = file ảnh đang dùng. Tìm bằng chữ đang hiện trước (grep), selector để xác nhận đúng chỗ.
+3. Trong một vòng duyệt, dùng lại đúng nhánh job đang chạy để link xem thử không đổi. Với yêu cầu sửa sau khi đã xuất bản, bắt đầu vòng duyệt mới từ `main`.
+4. Lấy thư mục được sửa từ `cards[].folder` trong job. Dòng `File:` chỉ là gợi ý vị trí, không cấp quyền sửa file khác. Tìm bằng chữ đang hiện trước, rồi xác nhận bằng selector.
 5. Sửa đúng yêu cầu, không sửa lan. Yêu cầu mơ hồ → hỏi lại kèm 2–3 phương án (skills/thiep mục D).
-6. Xong dòng nào đổi `[ ]` → `[x]` + ghi ngắn "đã …". Chụp lại `shoot.js`, commit, `npm run deploy` (preview — tự pull + push), gửi link + ảnh trước/sau.
-7. Đồng ý → merge main → `npm run deploy -- --prod` → `job.js status <job> xong`.
+6. Xong dòng nào đổi `[ ]` → `[x]` + ghi ngắn "đã …". Chụp lại `shoot.js`, kiểm đường tắt và deploy bản xem thử theo flow 30. Gửi cùng link duyệt và ảnh trước/sau, ghi **Chưa gửi khách**.
+7. Đưa hai lựa chọn **Sửa thêm** hoặc **Xuất bản để gửi khách**. Nếu có yêu cầu xuất bản rõ ràng, làm bước lên thật ở flow 30.

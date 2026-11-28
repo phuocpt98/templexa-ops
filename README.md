@@ -39,7 +39,8 @@ templexa-ops/
 │   ├── clone.js             copy mẫu #id → khach_<slug>/ (không đụng mẫu gốc)
 │   ├── new-card.js          thư mục trống cho thiệp thiết kế mới
 │   ├── og-cover.js          ảnh share 1200×630
-│   ├── shortlink.js         link khách /wedding|event|birthday/<slug>/ + OG + noindex
+│   ├── shortlink.js         đường tắt /wedding|event|birthday/<slug>/ theo dịp + OG + noindex
+│   ├── delivery.js          kiểm đường tắt và phân biệt link duyệt / link bàn giao
 │   ├── qr.js                QR mở thiệp (chung + từng khách)
 │   ├── shoot.js             chụp 3 ảnh dọc cover/open/sec-1
 │   ├── cut-icons.js         tách nền ảnh AI tạo (nền xanh #00FF00 / trắng) → icon trong suốt, tự cắt ảnh lưới
@@ -70,9 +71,12 @@ node scripts/to-webp.js <job>
 node scripts/shoot.js <job>
 node scripts/og-cover.js <job>                                                            # 30
 node scripts/shortlink.js <job> --title "…" --desc "…"
-node scripts/catalog.js add <job> --name "…" --label "…"
-cd Templexa && git add -A && git commit -m "…" && npm run deploy   # tự pull → push → deploy xem thử
-#   … chủ shop duyệt → merge main → npm run deploy -- --prod …
+# Chỉ thêm catalog nếu có yêu cầu trưng bày riêng.
+node scripts/delivery.js check <job>
+# Trong Templexa: commit các file đúng phạm vi job rồi npm run deploy.
+node scripts/delivery.js preview <job>
+#   … nhân viên yêu cầu xuất bản rõ ràng → merge main → npm run deploy -- --prod …
+node scripts/delivery.js production <job>
 node scripts/job.js status <job> xong && node scripts/job.js archive <job>               # 90
 ```
 
