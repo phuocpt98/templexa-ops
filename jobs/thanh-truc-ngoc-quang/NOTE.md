@@ -68,3 +68,6 @@ Lưu ý: lúc copy ban đầu đã nhầm lệch 1 vị trí ở #12/#15/#16/#17
 - Hero: tiêu đề/ngày/lời mời (kèm "Save the Date") đổi sang xanh đậm #1A3328 (var --text-primary) + text-shadow vầng sáng nhạt rgba(242,249,245,.9); dấu & vàng đậm #8C6D1F (was #C9A84C). Lý do: chữ xanh vừa #357A52 chìm vào nền lá/van trắng. Kiểm ảnh chụp 390/800/1280: chữ nổi rõ cả desktop (voan sáng) lẫn mobile dọc (nền lá tối).
 - Lễ Cưới: khối bố mẹ + cô dâu/chú rể thành lưới 2 cột (grid 1fr 1fr), mỗi hàng là 1 dòng chung: nhãn nhà → bố → mẹ → địa chỉ → cô dâu/chú rể. Nhà trai chừa ô trống hàng bố (ep-empty) nên 2 mẹ luôn thẳng hàng — đo getBoundingClientRect: 2 mẹ cùng top ở 390/800/1280px. Xóa class cũ .event-parents-col / .event-parents-roles.
 - Deploy preview lại 07/12 ~10:17 (72d29dc), curl -L kiểm live 200 + đúng CSS mới. Chưa production.
+
+## Sửa 07/12 chiều — câu chuyện cầu hôn thật, commit web 3dd078f, đã deploy preview
+- Mốc "Lời Cầu Hôn": Tháng 6, 2026 (demo) → Ngày 10/09/2026; nội dung theo lời user: "Dưới sự chứng kiến của mọi người, anh đã quỳ gối cầu hôn trong sự bất ngờ của em, và em nói "Say yes"." Kiểm ảnh chụp 390/1280, timeline đủ 4 mốc. Còn 2 mốc đầu (gặp nhau 3/2020, hẹn hò 8/2020) vẫn là demo mẫu — chờ user gửi nội dung thật nếu muốn thay.
