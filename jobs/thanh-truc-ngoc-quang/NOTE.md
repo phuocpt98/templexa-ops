@@ -63,3 +63,8 @@ Lưu ý: lúc copy ban đầu đã nhầm lệch 1 vị trí ở #12/#15/#16/#17
 1. Câu chuyện tình yêu thật? (hiện 3 mốc đầu vẫn là demo của mẫu 190)
 2. RSVP + lời chúc có nối Sheet trung tâm + làm Sheet link riêng cho khách không? (hiện chỉ lưu localStorage từng máy khách — như Hồng Điệp & Lương Nguyên đang chờ quyết)
 3. Tiêu đề hero trên desktop đè lên mặt cô dâu một phần (thiết kế gốc của mẫu 190: chữ lớn phủ giữa ảnh) — có muốn dời chữ xuống / đổi ảnh hero không?
+
+## Sửa theo phiếu 07/12 (4 điểm) — commit web 72d29dc, đã deploy preview
+- Hero: tiêu đề/ngày/lời mời (kèm "Save the Date") đổi sang xanh đậm #1A3328 (var --text-primary) + text-shadow vầng sáng nhạt rgba(242,249,245,.9); dấu & vàng đậm #8C6D1F (was #C9A84C). Lý do: chữ xanh vừa #357A52 chìm vào nền lá/van trắng. Kiểm ảnh chụp 390/800/1280: chữ nổi rõ cả desktop (voan sáng) lẫn mobile dọc (nền lá tối).
+- Lễ Cưới: khối bố mẹ + cô dâu/chú rể thành lưới 2 cột (grid 1fr 1fr), mỗi hàng là 1 dòng chung: nhãn nhà → bố → mẹ → địa chỉ → cô dâu/chú rể. Nhà trai chừa ô trống hàng bố (ep-empty) nên 2 mẹ luôn thẳng hàng — đo getBoundingClientRect: 2 mẹ cùng top ở 390/800/1280px. Xóa class cũ .event-parents-col / .event-parents-roles.
+- Deploy preview lại 07/12 ~10:17 (72d29dc), curl -L kiểm live 200 + đúng CSS mới. Chưa production.
