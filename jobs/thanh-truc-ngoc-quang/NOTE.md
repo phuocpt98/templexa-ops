@@ -1,0 +1,65 @@
+# Job: Thiệp cưới Thanh Trúc & Ngọc Quang (khach_thanh-truc-ngoc-quang)
+
+- Ngày: 07/12/2026. Mẫu gốc: gen_190 "Viet Green Fresh".
+- Nhánh: `job-thanh-truc-ngoc-quang` (từ main 942babd, worktree `~/workspace/templexa-thanh-truc-wt`).
+- Trạng thái: PREVIEW ONLY — chưa deploy production, chờ lệnh "deploy" riêng của user.
+
+## Thông tin khách (theo thiệp giấy user gửi — thiệp giấy là chuẩn)
+
+- Cô dâu: Võ Thị Thanh Trúc — Trưởng Nữ. Chú rể: Nguyễn Ngọc Quang — Quý Nam.
+- Cô dâu lên trước mọi nơi (thiệp nhà gái), monogram T & Q.
+- Nhà gái: Ông Võ Văn Châu & Bà Phạm Thị Thu Nga — Thôn 3, Xã Hồng Sơn, Tỉnh Lâm Đồng.
+- Nhà trai: chỉ Bà Nguyễn Thị Thùy (thiệp giấy không ghi cha — KHÔNG tự thêm) — KP Tâm Hưng, Xã Hàm Thuận, Tỉnh Lâm Đồng.
+- Tiệc Chung Vui (ngày chính): 16:30, Thứ Bảy 16/01/2027 (nhằm 09/12 Bính Ngọ), Sân Vườn Trúc Giang, Xã Hồng Sơn, Tỉnh Lâm Đồng.
+- Lễ Vu Quy: 09:00, Chủ Nhật 17/01/2027 (nhằm 10/12 Bính Ngọ), tại Tư Gia.
+- Bản đồ: https://maps.app.goo.gl/tiPPeBZ4fmTt3nLY9 (QL.1A Xã Hồng Sơn) — nút "Xem chỉ đường".
+- Nhạc: "Thật May Mắn" — OLEW (YouTube _9cBJsRsLPU), tải bằng yt-dlp → `products/shared/music/wedding/That May Man - OLEW.mp3` (221 giây, 160 kbps, ffprobe OK). Nút nhạc dùng `<audio>` như mẫu Vũ Trường.
+
+## Ảnh (17 file gốc trong `~/workspace/user/media_library/image/`, copy nguyên vẹn vào `customer/`, đã verify md5 từng file)
+
+| # | File gốc | Tên trong customer/ | Dùng ở |
+|---|---|---|---|
+| 1 | 2aoborhanealmqduk00hvz7cbzloxd4kjsekxd7i16.jpg | gallery-01-veil-kiss.jpg | Gallery 1 + hero mobile (≤640px) |
+| 2 | 2aoborhank40rm3eoaeuhwpw1mgut5xucwm9tnau22.jpg | lovestory-bg.jpg | Nền love story |
+| 3 | 2aoborhb1ro3hr84nhtavxiocahqdbnrdmxqloeo32.jpg | envelope-peek-1.jpg | Phong bì (trái) |
+| 4 | 2aoborhb1rxpqrashz6k7tiwbccjshnni5sefb4a31.jpg | gallery-02-studio-kiss.jpg | Gallery 2 |
+| 5 | 2aoborhb1yjb87o8viwwmq3yjpgzusbyphxvfvas30.jpg | envelope-peek-2.jpg | Phong bì (phải) |
+| 6 | 2aoborhcs4g6qtxcomcsvvffeyalrvctianxar8q18.jpg | hero.jpg | Hero desktop + nền phong bì + og-cover |
+| 7 | 2aoborhcs5remymwoa576cbwethpkn9yt4zeoioo17.jpg | bride.jpg | Couple-fly (cô dâu) |
+| 8 | 2aoborhcsdjgtkwzxl3wtsmxsv29azesku4qmdc820.jpg | gallery-03-veil-kiss.jpg | Gallery 3 |
+| 9 | 2aoborhcseevaooujuq77tgviepeo2qw4vdrtcco19.jpg | gallery-04-bride-alone.jpg | Gallery 4 |
+| 10 | 2aoborhcskhu4vb0qlao0yb5ld9nlvihfxwt2fb621.jpg | quote-bg.jpg | Nền quote |
+| 11 | 2aoborhcss46kjuopllebiadsymmu1rappkg8cii23.jpg | gallery-05-stone-path.jpg | Gallery 5 |
+| 12 | 2aoborhcstppb4vc1bndjibme7shgzzkl4ivlili24.jpg | gallery-06-bride-dance.jpg | Gallery 6 |
+| 13 | 2aoborhcsvvu5ybclcl9k99ctgacppmd64uanzwa25.jpg | footer-bg.jpg | Nền footer |
+| 14 | 2aoborhcsw8cflgrqtx2pm8boa08xfmoqydclg4g26.jpg | strip-1.jpg | Dải ảnh 1 |
+| 15 | 2aoborhct3agfsbbeficfswwmpgupr6iwa48d34q27.jpg | gallery-07-waterfall.jpg | Gallery 7 |
+| 16 | 2aoborhct3w7d6el0uybrdsnzoui0fllbqdocsww28.jpg | strip-2.jpg | Dải ảnh 2 |
+| 17 | 2aoborhct5rkehaaj1x4etgv6uut1duruxr06zei29.jpg | groom.jpg | Couple-fly (chú rể) |
+
+Lưu ý: lúc copy ban đầu đã nhầm lệch 1 vị trí ở #12/#15/#16/#17 (gallery-06/07, strip-2, groom) — đã phát hiện bằng đối chiếu md5 và copy lại đúng, verify 17/17 khớp.
+
+## Thay đổi so với mẫu 190
+
+- Tên/date/monogram quét toàn bộ file: grep còn 0 chuỗi demo (Hoàng Tài, Thuý Lanh, T & L, 20.12.2026, ABC, Nguyễn Huệ, 5 lời chúc giả, Everyday I Love You).
+- Đếm ngược: 2027-01-16T16:30:00. Lịch: Tháng 1, 2027, đánh dấu ngày 16 (16:30 Tiệc Chung Vui) + 17 (09:00 Lễ Vu Quy). ICS: DTSTART 20270116T093000, file `cuoi-thanh-truc-ngoc-quang.ics`.
+- Mục Lễ Cưới: khối bố mẹ 2 nhà + dòng "Cô dâu … Trưởng Nữ • Chú rể … Quý Nam", 2 thẻ (Tiệc Chung Vui + Lễ Vu Quy, kèm ngày âm lịch).
+- Love story: GIỮ nguyên 3 mốc demo của mẫu, chỉ sửa mốc cuối thành "Tháng 1, 2027 — Ngày 16/01/2027, chúng mình chính thức nên duyên vợ chồng…".
+- Lời chúc: XOÁ 5 lời chúc giả, danh sách bắt đầu trống; đổi localStorage key thành `thanh_truc_ngoc_quang_wishes` (tránh đụng key demo mẫu trên cùng origin).
+- RSVP giữ nguyên UI-only như mẫu.
+- `?ten=` / `?guest=`: hiện tên khách trên phong bì ("Kính mời: …", mặc định "Quý Khách"), giải mã lặp như mẫu Vũ Trường.
+- Hero mobile (≤640px): ảnh hero ngang #6 bị cắt mất mặt trên điện thoại dọc → dùng ảnh dọc #1 làm hero mobile (CSS media query, ảnh gốc không sửa).
+- og-cover.jpg 1200×630: dựng từ hero.jpg + panel chữ (script Dancing Script/Tinos/Be Vietnam Pro tự host trong `fonts/` vì Google Fonts không tải được trong headless).
+- Link tắt: `wedding/thanh-truc-ngoc-quang/index.html` + entry `wedding/config.js` (src → `khach_thanh-truc-ngoc-quang/code.html`). Chỉ live sau deploy production.
+
+## Kiểm tra (local, puppeteer)
+
+- 390 / 800 / 1280px: phong bì, hero, đếm ngược (40 ngày), lịch, timeline, 2 thẻ lễ, gallery 7 ảnh, RSVP, lời chúc (danh sách trống), footer — đều render đúng, mặt không bị cắt xấu (hero mobile dùng ảnh #1, desktop ảnh #6 thấy đủ 2 mặt).
+- DOM check: `?ten=Nguyễn Văn A` hiện đúng tên; không `?ten=` → "Quý Khách"; nút map đúng link; audio đúng file MP3; ICS đúng nội dung.
+- Hạn chế môi trường kiểm: headless Chromium trên cloud KHÔNG tải được Google Fonts / unpkg (ERR_TUNNEL_CONNECTION_FAILED) nên ảnh chụp hiện font dự phòng + icon lucide trống — trên trình duyệt thật sẽ load bình thường. MP3 request trong headless báo fail do python http.server không hỗ trợ Range, nhưng curl trả 200 đủ 4.450.581 byte — Cloudflare Pages hỗ trợ Range nên không phải lỗi thật.
+
+## Câu hỏi mở cho user
+
+1. Câu chuyện tình yêu thật? (hiện 3 mốc đầu vẫn là demo của mẫu 190)
+2. RSVP + lời chúc có nối Sheet trung tâm + làm Sheet link riêng cho khách không? (hiện chỉ lưu localStorage từng máy khách — như Hồng Điệp & Lương Nguyên đang chờ quyết)
+3. Tiêu đề hero trên desktop đè lên mặt cô dâu một phần (thiết kế gốc của mẫu 190: chữ lớn phủ giữa ảnh) — có muốn dời chữ xuống / đổi ảnh hero không?
