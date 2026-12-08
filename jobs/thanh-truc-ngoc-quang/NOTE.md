@@ -71,3 +71,6 @@ Lưu ý: lúc copy ban đầu đã nhầm lệch 1 vị trí ở #12/#15/#16/#17
 
 ## Sửa 07/12 chiều — câu chuyện cầu hôn thật, commit web 3dd078f, đã deploy preview
 - Mốc "Lời Cầu Hôn": Tháng 6, 2026 (demo) → Ngày 10/09/2026; nội dung theo lời user: "Dưới sự chứng kiến của mọi người, anh đã quỳ gối cầu hôn trong sự bất ngờ của em, và em nói "Say yes"." Kiểm ảnh chụp 390/1280, timeline đủ 4 mốc. Còn 2 mốc đầu (gặp nhau 3/2020, hẹn hò 8/2020) vẫn là demo mẫu — chờ user gửi nội dung thật nếu muốn thay.
+
+## Sửa 08/12 — xoá 2 mốc demo đầu timeline, commit web f456b35, đã deploy preview
+- Xoá hẳn "Lần Đầu Gặp Nhau" (Tháng 3, 2020) + "Bắt Đầu Hẹn Hò" (Tháng 8, 2020) theo ảnh khoanh user gửi. Timeline chỉ còn 2 mốc thật: Lời Cầu Hôn 10/09/2026 + Ngày Trọng Đại 16/01/2027. Kiểm live preview: 0 chuỗi demo cũ còn lại.
