@@ -224,7 +224,9 @@ async function runSegment(state, from, to) {
     const VENDOR_JS = { 'https://unpkg.com/lucide@': path.join(FOLDER, 'vendor', 'lucide.min.js'),
       // gen_212 nạp lucide từ jsdelivr (không phải unpkg) — thiếu là lucide.createIcons() nổ,
       // cả DOMContentLoaded chết theo, phong bì không mở được (phát hiện đêm 12/11).
-      'https://cdn.jsdelivr.net/npm/lucide@': path.join(FOLDER, 'vendor', 'lucide-0.344.0.min.js') };
+      'https://cdn.jsdelivr.net/npm/lucide@': path.join(FOLDER, 'vendor', 'lucide-0.344.0.min.js'),
+      // gen_229 (khach_2) nap animejs tu jsdelivr — thieu la ca IIFE chet, bia khong mo (26/12/2026).
+      'https://cdn.jsdelivr.net/npm/animejs@': path.join(FOLDER, 'vendor', 'anime.iife.min.js') };
     await page.setRequestInterception(true);
     page.on('request', (r) => {
       const u = r.url();
@@ -395,6 +397,12 @@ async function runSegment(state, from, to) {
         else if (st.click) {
           await frame.evaluate((s) => { const el = document.querySelector(s); if (el) { const r = el.getBoundingClientRect(); const o = { bubbles: true, cancelable: true, clientX: r.left + r.width / 2, clientY: r.top + r.height / 2, pointerId: 1, pointerType: 'touch', isPrimary: true }; el.dispatchEvent(new PointerEvent('pointerdown', o)); el.dispatchEvent(new MouseEvent('mousedown', o)); el.dispatchEvent(new PointerEvent('pointerup', o)); el.dispatchEvent(new MouseEvent('mouseup', o)); el.click(); } }, st.click).catch(() => {});
           if (st.nhac && nhacMs === null) nhacMs = Math.round(n * DT);
+        } else if (st.type) {
+          // Go ma vao o input (vd khoa ngay sinh gen_231): dien tung o + ban input/change.
+          await frame.evaluate((sel, text) => { const els = [...document.querySelectorAll(sel)];
+            els.forEach((el, i) => { el.focus(); el.value = text[i] || '';
+              el.dispatchEvent(new Event('input', { bubbles: true }));
+              el.dispatchEvent(new Event('change', { bubbles: true })); }); }, st.type, st.text || '').catch(() => {});
         } else if (st.scroll) await scrollTo(`() => document.querySelector(${JSON.stringify(st.scroll)})`, st.ms, st.cham);
         else if (st.scrollText) await scrollTo(`() => [...document.querySelectorAll(${JSON.stringify(st.scrollText[0])})].find((h) => h.textContent.includes(${JSON.stringify(st.scrollText[1])}))`, st.ms, st.cham);
         else if (st.top) await scrollTo(null, st.top);
