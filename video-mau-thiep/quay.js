@@ -205,7 +205,7 @@ const isMap = (u) => u.includes('google.com/maps') || u.includes('maps.google.co
 // ===== Một lượt Chrome: mở sân khấu, (khởi động), tua tới khung `from`, chụp tới khung `to`, đóng Chrome.
 async function runSegment(state, from, to) {
   const browser = await puppeteer.launch({
-    headless: true,
+    headless: true, protocolTimeout: 600000, // mau nang hd=2 captureScreenshot hay qua 180s mac dinh (191/190/372, 26/12/2026)
     userDataDir: path.join(JOB, 'profile'), // cache ảnh/font giữ lại giữa các đoạn và sau khi máy khởi động lại
     args: ['--no-sandbox', '--no-proxy-server', '--autoplay-policy=no-user-gesture-required', '--hide-scrollbars', '--mute-audio',
       // tiết kiệm RAM trên máy ảo: không dùng /dev/shm, không GPU, gộp tiến trình, tắt dịch vụ nền

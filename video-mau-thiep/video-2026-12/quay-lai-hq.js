@@ -15,6 +15,9 @@ const SO = path.join(HERE, 'danh-sach-video.md');
 const TIEN_DO = path.join(HERE, 'quay-lai-chat-luong-cao.md');
 const DRIVE_FOLDER = '13ixQDXA97xFHNW4vJP4VN2ZJJcfbmqAG';
 const FORCE = process.argv.includes('--force');
+const HD = process.env.HD || '2';
+const DOAN = process.env.DOAN || '20';
+const SKIP_DRIVE = process.env.SKIP_DRIVE === '1';
 const IDS = process.argv.slice(2).filter(a => /^\d+$/.test(a)).map(Number);
 const log = m => { const l = `[${new Date().toISOString().replace('T',' ').slice(0,19)}] ${m}`;
   console.log(l); fs.appendFileSync(path.join(HERE,'quay-lai-hq.log'), l+'\n'); };
@@ -73,7 +76,7 @@ function trichKhung(slug, mp4, dur){
   frames.forEach(f=>fs.rmSync(f,{force:true})); }
 function upDrive(file){
   const r=spawnSync('/opt/hatch/bin/hatch_gws_cli',['drive','+upload',file,'--parent',DRIVE_FOLDER],
-    {encoding:'utf8',timeout:180000});
+    {encoding:'utf8',timeout:900000});
   const out=(r.stdout||'')+(r.stderr||'');
   const m=out.match(/\{[\s\S]*\}/);
   if(r.status!==0||!m) throw new Error('Up Drive lỗi: '+out.slice(0,200));
@@ -86,7 +89,7 @@ function xoaDriveCu(tenFile){
   const r=spawnSync('/opt/hatch/bin/hatch_gws_cli',['drive','files','list','--params',
     JSON.stringify({q:`'${DRIVE_FOLDER}' in parents and name='${tenFile}' and trashed=false`,
       pageSize:20,fields:'files(id,name)'})],{encoding:'utf8',timeout:120000});
-  try{ for(const f of JSON.parse(r.stdout).files||[])
+  try{ for(const f of (r.stdout?JSON.parse(r.stdout).files:[])||[])
     spawnSync('/opt/hatch/bin/hatch_gws_cli',['drive','files','update','--params',
       JSON.stringify({fileId:f.id}),'--json','{"trashed":true}'],{encoding:'utf8',timeout:60000});
   }catch(e){ log('Xoá Drive cũ '+tenFile+' lỗi: '+e.message); } }
@@ -101,12 +104,18 @@ function xoaDriveCu(tenFile){
     const slug=slugOf(row), t0=Date.now();
     capNhatTienDo(row,'đang quay','','');
     try{
-      const r=spawnSync('node',[path.join(VM,'quay.js'),slug,'--hd','2','--fps','30','--doan','20','--lam-lai'],
+      const mp4Dich0=path.join(HERE,slug+'.mp4');
+      let mp4Nguon=path.join(VM,'video',slug+'.mp4');
+      const coSan=fs.existsSync(mp4Dich0)&&(()=>{try{const q=probeVideo(mp4Dich0);
+        return q.w===1080&&q.h===1920&&q.fps===30;}catch(e){return false;}})();
+      if(coSan){ log(`#${row.num} id ${id} file HQ da co san, bo qua quay, chi kiem + up Drive`); mp4Nguon=mp4Dich0; }
+      else{
+      const r=spawnSync('node',[path.join(VM,'quay.js'),slug,'--hd',HD,'--fps','30','--doan',DOAN],
         {cwd:OPS,encoding:'utf8',timeout:3600000,env:{...process.env,TEMPLEXA_DIR:MAIN_WT}});
       const out=(r.stdout||'')+(r.stderr||'');
       fs.appendFileSync(path.join(HERE,'quay-lai-hq.log'),out);
       if(r.status!==0) throw new Error(out.trim().split('\n').slice(-3).join(' | ').slice(0,300));
-      const mp4Nguon=path.join(VM,'video',slug+'.mp4');
+      }
       const coverNguon=path.join(VM,'video',slug+'-cover.jpg');
       if(!fs.existsSync(mp4Nguon)) throw new Error('Quay xong không thấy '+mp4Nguon);
       const p=probeVideo(mp4Nguon);
@@ -115,20 +124,21 @@ function xoaDriveCu(tenFile){
       trichKhung(slug,mp4Nguon,p.dur);
       if(khac<2) throw new Error(`Nghi đứng hình (khung khác ${khac}/3) — xem frames-check/${slug}.jpg`);
       const mp4Dich=path.join(HERE,slug+'.mp4'), coverDich=path.join(HERE,slug+'-cover.jpg');
-      fs.renameSync(mp4Nguon,mp4Dich);
+      if(mp4Nguon!==mp4Dich) fs.renameSync(mp4Nguon,mp4Dich);
       if(fs.existsSync(coverNguon)) fs.renameSync(coverNguon,coverDich);
       // bản rút gọn 12s
       fs.mkdirSync(path.join(HERE,'rut-gon'),{recursive:true});
       execFileSync('ffmpeg',['-y','-v','error','-i',mp4Dich,'-t','12','-c:v','libx264','-crf','27',
         '-preset','medium','-c:a','aac','-b:a','96k','-movflags','+faststart',
         path.join(HERE,'rut-gon',slug+'-rut-gon.mp4')]);
-      xoaDriveCu(slug+'.mp4'); if(fs.existsSync(coverDich)) xoaDriveCu(slug+'-cover.jpg');
-      const linkVideo=upDrive(mp4Dich);
-      const linkCover=fs.existsSync(coverDich)?upDrive(coverDich):'';
-      ghiSo(row,slug+'.mp4',`[video](${linkVideo})`+(linkCover?` · [cover](${linkCover})`:''),
-        '☁️ đã up Drive HQ 30fps'+(linkCover?'':' (không cover)'));
+      let linkVideo='', linkCover='';
+      if(!SKIP_DRIVE){ xoaDriveCu(slug+'.mp4'); if(fs.existsSync(coverDich)) xoaDriveCu(slug+'-cover.jpg');
+        linkVideo=upDrive(mp4Dich);
+        linkCover=fs.existsSync(coverDich)?upDrive(coverDich):''; }
+      ghiSo(row,slug+'.mp4',linkVideo?`[video](${linkVideo})`+(linkCover?` · [cover](${linkCover})`:''):row.drive,
+        SKIP_DRIVE?'🎬 HQ local, chờ up Drive':'☁️ đã up Drive HQ 30fps'+(linkCover?'':' (không cover)'));
       capNhatTienDo(row,'xong HQ',`${p.w}×${p.h} ${p.fps}fps ${p.mbps}Mbps ${p.dur.toFixed(0)}s ${p.mb}MB`,
-        `khung khác ${khac}/3, Drive mới`);
+        `khung khác ${khac}/3, `+(SKIP_DRIVE?'Drive chờ up':'Drive mới'));
       log(`#${row.num} id ${id} ${slug} XONG HQ ${p.dur.toFixed(0)}s ${p.mb}MB (${Math.round((Date.now()-t0)/60000)} phút)`);
     }catch(e){
       capNhatTienDo(row,'lỗi','',e.message.slice(0,160));
