@@ -34,7 +34,9 @@ const { execFileSync } = require('child_process');
 const FOLDER = __dirname;
 const OPS_ROOT = path.join(FOLDER, '..');
 // Muse: Templexa nằm trong ops/ · máy chủ shop: Templexa nằm cạnh templexa-ops/
-const TEMPLEXA = [path.join(OPS_ROOT, 'Templexa'), path.join(OPS_ROOT, '..', 'Templexa')].find((p) => fs.existsSync(p));
+// TEMPLEXA_DIR: trỏ thẳng tới checkout web muốn quay (vd worktree main hiện hành khi ops/Templexa đang ở nhánh job cũ).
+const TEMPLEXA = [process.env.TEMPLEXA_DIR, path.join(OPS_ROOT, 'Templexa'), path.join(OPS_ROOT, '..', 'Templexa')]
+  .filter(Boolean).find((p) => fs.existsSync(p));
 if (!TEMPLEXA) { console.error('LOI: không thấy thư mục Templexa/'); process.exit(1); }
 const puppeteer = require(path.join(TEMPLEXA, 'node_modules/puppeteer'));
 
@@ -297,7 +299,7 @@ async function runSegment(state, from, to) {
     if (!state.warm || TAI_FONT) {
       log('Vong khoi dong: nap san anh/font...');
       const firstClick = CFG.timeline.find((s) => s.click);
-      if (firstClick) await frame.evaluate((s) => { const el = document.querySelector(s); if (el) el.click(); }, firstClick.click).catch(() => {});
+      if (firstClick) await frame.evaluate((s) => { const el = document.querySelector(s); if (el) { const r = el.getBoundingClientRect(); const o = { bubbles: true, cancelable: true, clientX: r.left + r.width / 2, clientY: r.top + r.height / 2, pointerId: 1, pointerType: 'touch', isPrimary: true }; el.dispatchEvent(new PointerEvent('pointerdown', o)); el.dispatchEvent(new MouseEvent('mousedown', o)); el.dispatchEvent(new PointerEvent('pointerup', o)); el.dispatchEvent(new MouseEvent('mouseup', o)); el.click(); } }, firstClick.click).catch(() => {});
       for (let k = 0; k < 60; k++) await advance(DT);
       const H = await frame.evaluate(() => document.documentElement.scrollHeight);
       for (let y = 0; y <= H; y += 400) { await frame.evaluate((v) => window.scrollTo(0, v), y); await advance(DT); }
@@ -359,20 +361,31 @@ async function runSegment(state, from, to) {
     const scrollTo = async (findSrc, ms, cham) => {
       const [y0, y1] = await frame.evaluate((src) => {
         // Mẫu cuộn bằng body (vd gen_198) thì window.scrollTo vô hiệu — tự chọn phần tử cuộn thật.
+        // Mẫu cuộn trong khung chứa riêng (vd gen_369: trang cao đúng 1 màn, nội dung cuộn trong div)
+        // thì tìm tổ tiên cuộn được của phần tử đích.
         const de = document.documentElement, bd = document.body;
-        const sc = (bd && bd.scrollHeight - bd.clientHeight > de.scrollHeight - de.clientHeight) ? bd : de;
+        let sc = (bd && bd.scrollHeight - bd.clientHeight > de.scrollHeight - de.clientHeight) ? bd : de;
+        const el = src ? (0, eval)(src)() : null;
+        if (el && sc.scrollHeight - sc.clientHeight < 50) {
+          for (let a = el.parentElement; a && a !== bd; a = a.parentElement) {
+            const oy = getComputedStyle(a).overflowY;
+            if ((oy === 'auto' || oy === 'scroll') && a.scrollHeight - a.clientHeight > 50) { sc = a; break; }
+          }
+        }
+        window.__scroller = sc;
         const cur = sc.scrollTop;
         const max = sc.scrollHeight - sc.clientHeight;
         if (!src) return [cur, 0]; // null = về đầu trang
-        const el = (0, eval)(src)();
-        const to = el ? el.getBoundingClientRect().top + cur - 40 : cur;
+        const to = !el ? cur : (sc === de || sc === bd)
+          ? el.getBoundingClientRect().top + cur - 40
+          : el.getBoundingClientRect().top - sc.getBoundingClientRect().top + cur - 40;
         return [cur, Math.max(0, Math.min(max, to))];
       }, findSrc);
       const steps = Math.round(ms / DT);
       for (let i = 1; i <= steps; i++) {
         if (n >= to) throw STOP;
         const p = i / steps;
-        await frame.evaluate((y) => { const de = document.documentElement, bd = document.body; const sc = (bd && bd.scrollHeight - bd.clientHeight > de.scrollHeight - de.clientHeight) ? bd : de; sc.scrollTo({ top: y, behavior: 'instant' }); }, y0 + (y1 - y0) * (cham ? p : ease(p)));
+        await frame.evaluate((y) => { const sc = window.__scroller || document.documentElement; sc.scrollTo({ top: y, behavior: 'instant' }); }, y0 + (y1 - y0) * (cham ? p : ease(p)));
         await step();
       }
     };
@@ -380,7 +393,7 @@ async function runSegment(state, from, to) {
       for (const st of CFG.timeline) {
         if (st.sleep) { for (let k = Math.ceil(st.sleep / DT - 1e-9); k > 0; k--) await step(); }
         else if (st.click) {
-          await frame.evaluate((s) => { const el = document.querySelector(s); if (el) el.click(); }, st.click).catch(() => {});
+          await frame.evaluate((s) => { const el = document.querySelector(s); if (el) { const r = el.getBoundingClientRect(); const o = { bubbles: true, cancelable: true, clientX: r.left + r.width / 2, clientY: r.top + r.height / 2, pointerId: 1, pointerType: 'touch', isPrimary: true }; el.dispatchEvent(new PointerEvent('pointerdown', o)); el.dispatchEvent(new MouseEvent('mousedown', o)); el.dispatchEvent(new PointerEvent('pointerup', o)); el.dispatchEvent(new MouseEvent('mouseup', o)); el.click(); } }, st.click).catch(() => {});
           if (st.nhac && nhacMs === null) nhacMs = Math.round(n * DT);
         } else if (st.scroll) await scrollTo(`() => document.querySelector(${JSON.stringify(st.scroll)})`, st.ms, st.cham);
         else if (st.scrollText) await scrollTo(`() => [...document.querySelectorAll(${JSON.stringify(st.scrollText[0])})].find((h) => h.textContent.includes(${JSON.stringify(st.scrollText[1])}))`, st.ms, st.cham);
