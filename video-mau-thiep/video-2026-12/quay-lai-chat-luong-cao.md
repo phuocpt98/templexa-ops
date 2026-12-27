@@ -10,31 +10,31 @@ Thứ tự: 370 trước → 17 mẫu lỗi/thiếu (191, 190, 372, 238, 369, 12
 
 | # | id | Mẫu | Trạng thái | Thông số file HQ | Ngày xong | Ghi chú |
 |---|---|---|---|---|---|---|
-| 1 | 241 | Thiệp Cưới Vintage Phong Bì Lá — Khung Phim | chưa quay | | |  |
-| 2 | 198 | Thiệp Cưới - Trọng Nghĩa & Thu Thuỷ | chưa quay | | |  |
-| 3 | 269 | Thiệp Cưới Hồng Tro Flat-lay — Phong Bì Hoa Khô | chưa quay | | |  |
+| 1 | 241 | Thiệp Cưới Vintage Phong Bì Lá — Khung Phim | xong HQ | 1080×1920 30fps 9.6Mbps 64s 74MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
+| 2 | 198 | Thiệp Cưới - Trọng Nghĩa & Thu Thuỷ | lỗi |  |  | [2026-12-27 00:17:07] Doan 40.0s loi lan 2: Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeou |
+| 3 | 269 | Thiệp Cưới Hồng Tro Flat-lay — Phong Bì Hoa Khô | xong HQ | 1080×1920 30fps 9.6Mbps 49s 56MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 4 | 191 | Thiệp Cưới - Việt Mềm Mại Hỷ | xong HQ | 1080×1920 30fps 9.9Mbps 56s 67MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 5 | 271 | Thiệp Cưới Bích Ngọc Trai — Phong Bì Navy & Song Hỷ | chưa quay | | |  |
-| 6 | 217 | Thiệp Cưới Garden Gate — Cổng Vườn Xanh | chưa quay | | |  |
+| 5 | 271 | Thiệp Cưới Bích Ngọc Trai — Phong Bì Navy & Song Hỷ | xong HQ | 1080×1920 30fps 9.7Mbps 61s 71MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 6 | 217 | Thiệp Cưới Garden Gate — Cổng Vườn Xanh | xong HQ | 1080×1920 30fps 10.0Mbps 57s 68MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 7 | 187 | Thiệp Cưới Chibi Đỏ — Dễ Thương Truyền Thống | xong HQ | 1080×1920 30fps 9.7Mbps 66s 77MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 8 | 190 | Thiệp Cưới - Viet Green Fresh | xong HQ | 1080×1920 30fps 9.9Mbps 59s 70MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 9 | 372 | Thiệp Cưới Phớt Hồng Thanh Tao — Cửa Hoa Ly Hồng | xong HQ | 1080×1920 30fps 9.5Mbps 47s 54MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 10 | 371 | Thiệp Cưới Phong Bì Màu Be — Ngày Chung Đôi | xong HQ | 1080×1920 30fps 9.5Mbps 50s 57MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 11 | 369 | Thiệp Cưới Song Hỷ Đỏ Burgundy — Phong Bì Nơ Lụa Rượu Vang | xong HQ | 1080×1920 30fps 9.8Mbps 65s 76MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 12 | 328 | Thiệp Cưới Trúc Đào — Xanh Rêu Ấn Son | chưa quay | | |  |
-| 13 | 327 | Thiệp Cưới Nhật Báo Tình Yêu — Báo Xưa Sài Gòn | chưa quay | | |  |
+| 12 | 328 | Thiệp Cưới Trúc Đào — Xanh Rêu Ấn Son | xong HQ | 1080×1920 30fps 9.7Mbps 60s 70MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 13 | 327 | Thiệp Cưới Nhật Báo Tình Yêu — Báo Xưa Sài Gòn | xong HQ | 1080×1920 30fps 9.7Mbps 55s 64MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 14 | 326 | Thiệp Cưới Đêm Sao Ngân Hà — Xanh Navy Lấp Lánh | xong HQ | 1080×1920 30fps 9.8Mbps 62s 73MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 15 | 325 | Thiệp Cưới Xám Trắng Tối Giản — Ảnh Studio Đen Trắng | chưa quay | | |  |
-| 16 | 324 | Thiệp Cưới Xanh Rêu — Save The Date, Chuyện Tình Chúng Mình | chưa quay | | |  |
-| 17 | 323 | Thiệp Cưới Đỏ Song Hỷ — Cửa Son Long Phụng | chưa quay | | |  |
-| 18 | 322 | Thiệp Cưới Pastel Tím Đào — Ảnh Trái Tim, Bướm Bay | chưa quay | | |  |
-| 19 | 321 | Thiệp Cưới Phong Bì Be — Nút Mở Thiệp Cam Đào | chưa quay | | |  |
-| 20 | 320 | Thiệp Cưới Romantic — Save The Date Lấp Lánh | chưa quay | | |  |
-| 21 | 319 | Thiệp Cưới Đỏ Phong Bì — Mây Vàng Truyền Thống | chưa quay | | |  |
-| 22 | 340 | Thiệp Sinh Nhật Hồng Vàng Bóng Bay — Birthday | chưa quay | | |  |
-| 23 | 335 | Thiệp Sinh Nhật 25 — Đêm Tiệc Đen Vàng Sang Trọng | chưa quay | | |  |
+| 15 | 325 | Thiệp Cưới Xám Trắng Tối Giản — Ảnh Studio Đen Trắng | xong HQ | 1080×1920 30fps 9.4Mbps 52s 59MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 16 | 324 | Thiệp Cưới Xanh Rêu — Save The Date, Chuyện Tình Chúng Mình | xong HQ | 1080×1920 30fps 9.7Mbps 52s 61MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 17 | 323 | Thiệp Cưới Đỏ Song Hỷ — Cửa Son Long Phụng | xong HQ | 1080×1920 30fps 9.8Mbps 56s 66MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 18 | 322 | Thiệp Cưới Pastel Tím Đào — Ảnh Trái Tim, Bướm Bay | xong HQ | 1080×1920 30fps 9.7Mbps 59s 69MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 19 | 321 | Thiệp Cưới Phong Bì Be — Nút Mở Thiệp Cam Đào | xong HQ | 1080×1920 30fps 9.9Mbps 55s 66MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 20 | 320 | Thiệp Cưới Romantic — Save The Date Lấp Lánh | xong HQ | 1080×1920 30fps 9.6Mbps 52s 61MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 21 | 319 | Thiệp Cưới Đỏ Phong Bì — Mây Vàng Truyền Thống | xong HQ | 1080×1920 30fps 9.8Mbps 55s 65MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 22 | 340 | Thiệp Sinh Nhật Hồng Vàng Bóng Bay — Birthday | xong HQ | 1080×1920 30fps 9.9Mbps 42s 50MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 23 | 335 | Thiệp Sinh Nhật 25 — Đêm Tiệc Đen Vàng Sang Trọng | xong HQ | 1080×1920 30fps 9.7Mbps 51s 59MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 24 | 339 | Thiệp Sinh Nhật Hộp Quà Bóng Bay | xong HQ | 1080×1920 30fps 9.6Mbps 46s 53MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 25 | 337 | Thiệp Sinh Nhật 20 — Đĩa Than Retro | chưa quay | | |  |
+| 25 | 337 | Thiệp Sinh Nhật 20 — Đĩa Than Retro | đang quay |  |  |  |
 | 26 | 336 | Thiệp Sinh Nhật Mèo Hồng Đáng Yêu | chưa quay | | |  |
 | 27 | 338 | Thiệp Sinh Nhật Bé — Phiêu Lưu Đáy Biển | chưa quay | | |  |
 | 28 | 267 | Thiệp Sinh Nhật Bé — Bear Party Pastel | chưa quay | | |  |
