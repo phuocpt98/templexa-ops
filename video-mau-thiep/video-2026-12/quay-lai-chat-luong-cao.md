@@ -11,7 +11,7 @@ Thứ tự: 370 trước → 17 mẫu lỗi/thiếu (191, 190, 372, 238, 369, 12
 | # | id | Mẫu | Trạng thái | Thông số file HQ | Ngày xong | Ghi chú |
 |---|---|---|---|---|---|---|
 | 1 | 241 | Thiệp Cưới Vintage Phong Bì Lá — Khung Phim | xong HQ | 1080×1920 30fps 9.6Mbps 64s 74MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 2 | 198 | Thiệp Cưới - Trọng Nghĩa & Thu Thuỷ | lỗi |  |  | [2026-12-27 00:17:07] Doan 40.0s loi lan 2: Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeou |
+| 2 | 198 | Thiệp Cưới - Trọng Nghĩa & Thu Thuỷ | xong HQ | 1080×1920 30fps 9.8Mbps 54s 63MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 3 | 269 | Thiệp Cưới Hồng Tro Flat-lay — Phong Bì Hoa Khô | xong HQ | 1080×1920 30fps 9.6Mbps 49s 56MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 4 | 191 | Thiệp Cưới - Việt Mềm Mại Hỷ | xong HQ | 1080×1920 30fps 9.9Mbps 56s 67MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 5 | 271 | Thiệp Cưới Bích Ngọc Trai — Phong Bì Navy & Song Hỷ | xong HQ | 1080×1920 30fps 9.7Mbps 61s 71MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
@@ -34,43 +34,43 @@ Thứ tự: 370 trước → 17 mẫu lỗi/thiếu (191, 190, 372, 238, 369, 12
 | 22 | 340 | Thiệp Sinh Nhật Hồng Vàng Bóng Bay — Birthday | xong HQ | 1080×1920 30fps 9.9Mbps 42s 50MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 23 | 335 | Thiệp Sinh Nhật 25 — Đêm Tiệc Đen Vàng Sang Trọng | xong HQ | 1080×1920 30fps 9.7Mbps 51s 59MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 24 | 339 | Thiệp Sinh Nhật Hộp Quà Bóng Bay | xong HQ | 1080×1920 30fps 9.6Mbps 46s 53MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 25 | 337 | Thiệp Sinh Nhật 20 — Đĩa Than Retro | đang quay |  |  |  |
-| 26 | 336 | Thiệp Sinh Nhật Mèo Hồng Đáng Yêu | chưa quay | | |  |
-| 27 | 338 | Thiệp Sinh Nhật Bé — Phiêu Lưu Đáy Biển | chưa quay | | |  |
-| 28 | 267 | Thiệp Sinh Nhật Bé — Bear Party Pastel | chưa quay | | |  |
+| 25 | 337 | Thiệp Sinh Nhật 20 — Đĩa Than Retro | xong HQ | 1080×1920 30fps 9.6Mbps 46s 53MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 26 | 336 | Thiệp Sinh Nhật Mèo Hồng Đáng Yêu | xong HQ | 1080×1920 30fps 9.6Mbps 45s 52MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 27 | 338 | Thiệp Sinh Nhật Bé — Phiêu Lưu Đáy Biển | xong HQ | 1080×1920 30fps 9.6Mbps 50s 58MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 28 | 267 | Thiệp Sinh Nhật Bé — Bear Party Pastel | xong HQ | 1080×1920 30fps 9.7Mbps 48s 56MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 29 | 229 | Thiệp Sinh Nhật Ty Ni - White Gold Bling Bling | xong HQ | 1080×1920 30fps 10.0Mbps 45s 54MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 30 | 231 | Thiệp Thôi Nôi Bé Gái — Bé Mimi Hồng Pastel | xong HQ | 1080×1920 30fps 9.6Mbps 45s 52MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 31 | 373 | Thôi Nôi Bé An Nhiên — Bướm Ma Thuật | chưa quay | | |  |
+| 31 | 373 | Thôi Nôi Bé An Nhiên — Bướm Ma Thuật | xong HQ | 1080×1920 30fps 9.5Mbps 45s 51MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 32 | 370 | Thôi Nôi Bé Gấu — Khinh Khí Cầu ONEderful | xong HQ | 1080×1920 30fps 9.7Mbps 42s 49MB | 2026-12-26 | khung đầu/giữa/cuối đã xem, cuộn đủ, Drive mới |
-| 33 | 368 | Thôi Nôi Bé Gia Bảo — Nhật Ký Lưu Niệm | chưa quay | | |  |
-| 34 | 365 | Thôi Nôi Bé Rio — Chai Thư Đại Dương | chưa quay | | |  |
-| 35 | 363 | Thôi Nôi Bé Minh Anh — Caro Bé Tròn 1 Tuổi | chưa quay | | |  |
-| 36 | 313 | Thiệp Thôi Nôi Cung Thiên Bình — Bập Bênh Trên Mây | chưa quay | | |  |
-| 37 | 348 | Thôi Nôi Bé Mai — Chuyến Tàu Đêm Đến Vì Sao (Sao Nhỏ) | chưa quay | | |  |
-| 38 | 312 | Thiệp Thôi Nôi Cung Xử Nữ — Khu Vườn Nhỏ Của Bé | chưa quay | | |  |
-| 39 | 346 | Thôi Nôi Bé Quân — Chuyến Xe Đi Tìm Đại Dương (Cá Voi Nhỏ) | chưa quay | | |  |
-| 40 | 347 | Thôi Nôi Bé Thư — Khu Rừng Kỳ Diệu (Gấu Con) | chưa quay | | |  |
-| 41 | 306 | Thiệp Sinh Nhật 1 Tuổi — Bé Ôm Đèn Lồng Đêm Trăng | chưa quay | | |  |
+| 33 | 368 | Thôi Nôi Bé Gia Bảo — Nhật Ký Lưu Niệm | xong HQ | 1080×1920 30fps 9.7Mbps 55s 64MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 34 | 365 | Thôi Nôi Bé Rio — Chai Thư Đại Dương | xong HQ | 1080×1920 30fps 9.8Mbps 50s 59MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 35 | 363 | Thôi Nôi Bé Minh Anh — Caro Bé Tròn 1 Tuổi | xong HQ | 1080×1920 30fps 9.6Mbps 42s 49MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 36 | 313 | Thiệp Thôi Nôi Cung Thiên Bình — Bập Bênh Trên Mây | xong HQ | 1080×1920 30fps 9.7Mbps 52s 61MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 37 | 348 | Thôi Nôi Bé Mai — Chuyến Tàu Đêm Đến Vì Sao (Sao Nhỏ) | xong HQ | 1080×1920 30fps 9.5Mbps 55s 63MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 38 | 312 | Thiệp Thôi Nôi Cung Xử Nữ — Khu Vườn Nhỏ Của Bé | xong HQ | 1080×1920 30fps 9.5Mbps 50s 57MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 39 | 346 | Thôi Nôi Bé Quân — Chuyến Xe Đi Tìm Đại Dương (Cá Voi Nhỏ) | xong HQ | 1080×1920 30fps 9.6Mbps 56s 65MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 40 | 347 | Thôi Nôi Bé Thư — Khu Rừng Kỳ Diệu (Gấu Con) | xong HQ | 1080×1920 30fps 9.1Mbps 55s 60MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 41 | 306 | Thiệp Sinh Nhật 1 Tuổi — Bé Ôm Đèn Lồng Đêm Trăng | xong HQ | 1080×1920 30fps 9.6Mbps 45s 52MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 42 | 333 | Thiệp Thôi Nôi Phi Hành Gia Nhí — Bé Gia Huy | xong HQ | 1080×1920 30fps 9.7Mbps 56s 65MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 43 | 330 | Thiệp Thôi Nôi Vườn Hoa Hồng — Bé An Nhiên | xong HQ | 1080×1920 30fps 9.7Mbps 56s 65MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 44 | 329 | Thiệp Thôi Nôi Bầu Trời Mây Xanh — Bé Hoàng Nam | xong HQ | 1080×1920 30fps 9.8Mbps 56s 66MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 45 | 331 | Thiệp Thôi Nôi Đồ Chơi Sắc Màu — Bé Minh Khôi | chưa quay | | |  |
+| 45 | 331 | Thiệp Thôi Nôi Đồ Chơi Sắc Màu — Bé Minh Khôi | xong HQ | 1080×1920 30fps 9.7Mbps 56s 65MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 46 | 332 | Thiệp Thôi Nôi Rừng Xanh Thú Nhỏ — Bé Bảo Ngọc | xong HQ | 1080×1920 30fps 9.6Mbps 56s 65MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 47 | 334 | Thiệp Thôi Nôi Nhật Báo Bé Yêu — Bé Minh An | chưa quay | | |  |
-| 48 | 311 | Thôi Nôi Nhân Mã — Mũi Tên Bay | chưa quay | | |  |
-| 49 | 310 | Thôi Nôi Bọ Cạp — Huyền Bí | chưa quay | | |  |
-| 50 | 309 | Thôi Nôi Thiên Bình — Nhịp Cân Bằng | chưa quay | | |  |
-| 51 | 308 | Thôi Nôi Xử Nữ — Khu Vườn Tinh Khôi | chưa quay | | |  |
-| 52 | 307 | Thôi Nôi Bạch Dương — Ngọn Lửa Nhỏ | chưa quay | | |  |
+| 47 | 334 | Thiệp Thôi Nôi Nhật Báo Bé Yêu — Bé Minh An | xong HQ | 1080×1920 30fps 9.7Mbps 56s 65MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 48 | 311 | Thôi Nôi Nhân Mã — Mũi Tên Bay | xong HQ | 1080×1920 30fps 9.4Mbps 45s 51MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 49 | 310 | Thôi Nôi Bọ Cạp — Huyền Bí | xong HQ | 1080×1920 30fps 9.5Mbps 45s 51MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 50 | 309 | Thôi Nôi Thiên Bình — Nhịp Cân Bằng | xong HQ | 1080×1920 30fps 9.4Mbps 45s 50MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 51 | 308 | Thôi Nôi Xử Nữ — Khu Vườn Tinh Khôi | xong HQ | 1080×1920 30fps 9.4Mbps 45s 51MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 52 | 307 | Thôi Nôi Bạch Dương — Ngọn Lửa Nhỏ | xong HQ | 1080×1920 30fps 9.4Mbps 45s 51MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 53 | 364 | Thôi Nôi Bé Sóc — Wild One Safari | xong HQ | 1080×1920 30fps 7.3Mbps 32s 28MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 54 | 304 | Thiệp Thôi Nôi Bé Trai Tuổi Tỵ — Gấu Bông & Khinh Khí Cầu | chưa quay | | |  |
-| 55 | 303 | Thiệp Đầy Tháng Bé Gái — Hồng Pastel Thỏ Bông | chưa quay | | |  |
-| 56 | 305 | Thiệp Đầy Tháng Bé Trai Tuổi Ngọ — Ngựa Gỗ Xanh Dương | chưa quay | | |  |
-| 57 | 290 | Thiệp Thôi Nôi Bé Trai, Bé Gái — Cừu Non & Đồi Cúc | chưa quay | | |  |
-| 58 | 268 | Thiệp Thôi Nôi Bé Trai, Bé Gái — Thỏ Ngủ Trên Mây | chưa quay | | |  |
+| 54 | 304 | Thiệp Thôi Nôi Bé Trai Tuổi Tỵ — Gấu Bông & Khinh Khí Cầu | xong HQ | 1080×1920 30fps 9.6Mbps 45s 52MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 55 | 303 | Thiệp Đầy Tháng Bé Gái — Hồng Pastel Thỏ Bông | xong HQ | 1080×1920 30fps 9.7Mbps 45s 52MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 56 | 305 | Thiệp Đầy Tháng Bé Trai Tuổi Ngọ — Ngựa Gỗ Xanh Dương | xong HQ | 1080×1920 30fps 9.7Mbps 45s 52MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 57 | 290 | Thiệp Thôi Nôi Bé Trai, Bé Gái — Cừu Non & Đồi Cúc | xong HQ | 1080×1920 30fps 9.7Mbps 55s 64MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 58 | 268 | Thiệp Thôi Nôi Bé Trai, Bé Gái — Thỏ Ngủ Trên Mây | xong HQ | 1080×1920 30fps 9.8Mbps 53s 62MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 59 | 234 | Thiệp Đầy Tháng Bé Trai — Thuỷ Thủ Little Sailor | xong HQ | 1080×1920 30fps 9.8Mbps 47s 55MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
-| 60 | 226 | Thiệp Đầy Tháng Bé Trai — Bé Bảo Pastel Xanh | chưa quay | | |  |
-| 61 | 237 | Thiệp Mời Họp Lớp — Sổ Liên Lạc Retro | chưa quay | | |  |
-| 62 | 239 | Thiệp Liên Hoan Gặp Mặt — Bảng Tin Lớp Học | chưa quay | | |  |
+| 60 | 226 | Thiệp Đầy Tháng Bé Trai — Bé Bảo Pastel Xanh | xong HQ | 1080×1920 30fps 9.8Mbps 45s 53MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 61 | 237 | Thiệp Mời Họp Lớp — Sổ Liên Lạc Retro | xong HQ | 1080×1920 30fps 9.7Mbps 55s 64MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 62 | 239 | Thiệp Liên Hoan Gặp Mặt — Bảng Tin Lớp Học | xong HQ | 1080×1920 30fps 10.0Mbps 55s 66MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 63 | 238 | Thiệp Liên Hoan Gặp Mặt — Cuốn Phim Tuổi Học Trò | xong HQ | 1080×1920 30fps 9.9Mbps 51s 61MB | 2026-12-26 | khung khác 3/3, Drive mới |
-| 64 | 240 | Thiệp Liên Hoan Gặp Mặt — Trang Trọng | chưa quay | | |  |
+| 64 | 240 | Thiệp Liên Hoan Gặp Mặt — Trang Trọng | xong HQ | 1080×1920 30fps 9.4Mbps 50s 56MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
