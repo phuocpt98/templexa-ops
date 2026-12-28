@@ -28,8 +28,8 @@ Thứ tự: 370 trước → 17 mẫu lỗi/thiếu (191, 190, 372, 238, 369, 12
 | 16 | 324 | Thiệp Cưới Xanh Rêu — Save The Date, Chuyện Tình Chúng Mình | xong HQ | 1080×1920 30fps 9.7Mbps 52s 61MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 17 | 323 | Thiệp Cưới Đỏ Song Hỷ — Cửa Son Long Phụng | xong HQ | 1080×1920 30fps 9.8Mbps 56s 66MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 18 | 322 | Thiệp Cưới Pastel Tím Đào — Ảnh Trái Tim, Bướm Bay | xong HQ | 1080×1920 30fps 9.7Mbps 59s 69MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
-| 19 | 321 | Thiệp Cưới Phong Bì Be — Nút Mở Thiệp Cam Đào | xong HQ | 1080×1920 30fps 9.9Mbps 55s 66MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
-| 20 | 320 | Thiệp Cưới Romantic — Save The Date Lấp Lánh | xong HQ | 1080×1920 30fps 9.6Mbps 52s 61MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+| 19 | 321 | Thiệp Cưới Phong Bì Be — Nút Mở Thiệp Cam Đào | xong HQ + ảnh động | 1080×1920 30fps 10.1Mbps 54,5s 66MB | 2026-12-28 | quay lại đóng băng trái tim CSS background, step 170ms; hero trắng sau mở thiệp (có từ trước); Drive chờ up |
+| 20 | 320 | Thiệp Cưới Romantic — Save The Date Lấp Lánh | xong HQ + ảnh động | 1080×1920 30fps 9.8Mbps 52s 61MB | 2026-12-28 | quay lại đóng băng trái tim CSS background, step 100ms; Drive chờ up |
 | 21 | 319 | Thiệp Cưới Đỏ Phong Bì — Mây Vàng Truyền Thống | xong HQ | 1080×1920 30fps 9.8Mbps 55s 65MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 22 | 340 | Thiệp Sinh Nhật Hồng Vàng Bóng Bay — Birthday | xong HQ | 1080×1920 30fps 9.9Mbps 42s 50MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 23 | 335 | Thiệp Sinh Nhật 25 — Đêm Tiệc Đen Vàng Sang Trọng | xong HQ | 1080×1920 30fps 9.7Mbps 51s 59MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
@@ -41,7 +41,7 @@ Thứ tự: 370 trước → 17 mẫu lỗi/thiếu (191, 190, 372, 238, 369, 12
 | 29 | 229 | Thiệp Sinh Nhật Ty Ni - White Gold Bling Bling | xong HQ | 1080×1920 30fps 10.0Mbps 45s 54MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 30 | 231 | Thiệp Thôi Nôi Bé Gái — Bé Mimi Hồng Pastel | xong HQ | 1080×1920 30fps 9.6Mbps 45s 52MB | 2026-12-26 | khung khác 3/3, Drive chờ up |
 | 31 | 373 | Thôi Nôi Bé An Nhiên — Bướm Ma Thuật | xong HQ | 1080×1920 30fps 9.5Mbps 45s 51MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
-| 32 | 370 | Thôi Nôi Bé Gấu — Khinh Khí Cầu ONEderful | xong HQ | 1080×1920 30fps 9.7Mbps 42s 49MB | 2026-12-26 | khung đầu/giữa/cuối đã xem, cuộn đủ, Drive mới |
+| 32 | 370 | Thôi Nôi Bé Gấu — Khinh Khí Cầu ONEderful | xong HQ v3 + đã đăng thay | 1080×1920 30fps 9.96Mbps 50,5s 60MB | 2026-12-28 | đóng băng hero-anim.webp, YAVG 0,98; đăng v3 FB/IG/Threads 28/12, IG cũ đã archive, FB/Threads cũ chờ xoá qua extension; Drive chờ up v3 |
 | 33 | 368 | Thôi Nôi Bé Gia Bảo — Nhật Ký Lưu Niệm | xong HQ | 1080×1920 30fps 9.7Mbps 55s 64MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 34 | 365 | Thôi Nôi Bé Rio — Chai Thư Đại Dương | xong HQ | 1080×1920 30fps 9.8Mbps 50s 59MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 35 | 363 | Thôi Nôi Bé Minh Anh — Caro Bé Tròn 1 Tuổi | xong HQ | 1080×1920 30fps 9.6Mbps 42s 49MB | 2026-12-27 | khung khác 3/3, Drive chờ up |

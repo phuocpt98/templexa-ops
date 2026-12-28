@@ -74,7 +74,10 @@ function startServer() {
   return new Promise((resolve) => {
     const srv = http.createServer((req, res) => {
       try {
-        const file = resolveFile(decodeURIComponent(req.url.split('?')[0]));
+        const urlPath = decodeURIComponent(req.url.split('?')[0]);
+        const file = urlPath.startsWith('/__anim/')
+          ? path.join(ANIM_DIR, urlPath.slice('/__anim/'.length))
+          : resolveFile(urlPath);
         if (!fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); res.end('not found'); return; }
         const ext = path.extname(file).toLowerCase();
         const headers = { 'Content-Type': MIME[ext] || 'application/octet-stream' };
@@ -87,10 +90,90 @@ function startServer() {
   });
 }
 
+
+// ===== Anh dong GIF/WebP: dong bang/step theo dong ho ao (sua 27/12/2026) =====
+// Anh dong khong nam trong document.getAnimations(), dong ho ao khong pause duoc:
+// no chay theo thoi gian THAT trong luc chup snapshot (0,1-0,8s that/khung) nen len
+// video nhanh gap 7,5-24 lan (may/khinh khi cau gen_370 dao dong nhu tua).
+// Fix o tang pipeline: quet anh .gif/.webp dong trong thu muc thiep, trich san tung
+// khung tinh + duration bang ffmpeg/ffprobe, luc quay advance() doi src cua <img>
+// (va backgroundImage cua phan tu dung anh dong lam CSS background, vd trai tim
+// gen_320/gen_321 — bo sung 28/12/2026) sang khung tinh dung thoi gian ao hien
+// tai (step theo duration goc).
+const ANIM_DIR = path.join(FOLDER, 'video', '.anim-cache');
+function probeAnimFrames(file) {
+  try {
+    const out = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0',
+      '-show_entries', 'frame=duration_time', '-of', 'csv=p=0', file], { encoding: 'utf8' });
+    const durs = out.trim().split('\n').map((x) => Math.round(parseFloat(x) * 1000)).filter((x) => x > 0);
+    return durs.length > 1 ? durs : null;
+  } catch (e) { return null; }
+}
+function scanAnimatedImages() {
+  const map = {}; // urlPath -> {hash, durs:[ms], total}
+  const thiepFile = path.join(OPS_ROOT, CFG.thiep).replace(path.join(OPS_ROOT, 'Templexa'), TEMPLEXA);
+  const thiepDir = path.dirname(thiepFile);
+  const candidates = new Set();
+  const walk = (d) => {
+    let ents = [];
+    try { ents = fs.readdirSync(d, { withFileTypes: true }); } catch (e) { return; }
+    for (const e of ents) {
+      const f = path.join(d, e.name);
+      if (e.isDirectory()) walk(f);
+      else if (/\.(gif|webp)$/i.test(e.name)) candidates.add(f);
+    }
+  };
+  walk(thiepDir);
+  // Anh dong tham chieu ngoai thu muc thiep (vd ../shared/...): quet src/url trong index.html
+  try {
+    const html = fs.readFileSync(thiepFile, 'utf8');
+    for (const m of html.matchAll(/["'(]([^"')\s]+\.(?:gif|webp))(?:\?[^"')\s]*)?["')]/gi)) {
+      if (/^https?:/i.test(m[1])) continue;
+      candidates.add(path.resolve(thiepDir, decodeURIComponent(m[1])));
+    }
+  } catch (e) {}
+  for (const file of candidates) {
+    if (!fs.existsSync(file)) continue;
+    const durs = probeAnimFrames(file);
+    if (!durs) continue;
+    const st = fs.statSync(file);
+    const hash = require('crypto').createHash('sha1')
+      .update(file + '|' + st.size + '|' + Math.round(st.mtimeMs)).digest('hex').slice(0, 12);
+    const dir = path.join(ANIM_DIR, hash);
+    const doneMark = path.join(dir, 'done.json');
+    // Cache cu co the sai so khung: ffmpeg mac dinh nhan ban khung theo r_frame_rate
+    // (vd webp 4 khung/170ms bi trich thanh 20 file, f001-f004 giong het nhau ->
+    // anh dong dung cung 1 khung, gen_321 28/12/2026). Trich bang passthrough de
+    // moi khung goc ra dung 1 file; cache lech so khung thi trich lai.
+    const soFileCache = fs.existsSync(dir)
+      ? fs.readdirSync(dir).filter((n) => /^f\d+\.png$/.test(n)).length : 0;
+    if (!fs.existsSync(doneMark) || soFileCache !== durs.length) {
+      fs.rmSync(dir, { recursive: true, force: true });
+      fs.mkdirSync(dir, { recursive: true });
+      execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-fps_mode', 'passthrough',
+        path.join(dir, 'f%03d.png')], { stdio: 'pipe' });
+      fs.writeFileSync(doneMark, JSON.stringify({ file, durs }));
+    }
+    // Khoa khop theo duong dan URL ma trinh duyet se thay (/Templexa/... hoac /video-mau-thiep/...)
+    let urlPath = null;
+    if (file.startsWith(TEMPLEXA)) urlPath = '/Templexa/' + path.relative(TEMPLEXA, file).split(path.sep).join('/');
+    else if (file.startsWith(OPS_ROOT)) urlPath = '/' + path.relative(OPS_ROOT, file).split(path.sep).join('/');
+    if (urlPath) map[urlPath] = { hash, durs, total: durs.reduce((a, b) => a + b, 0) };
+  }
+  return map;
+}
+let ANIM_MAP = {};
+try { ANIM_MAP = scanAnimatedImages(); } catch (e) { console.error('Quet anh dong loi (quay tiep khong dong bang):', e.message); }
+if (Object.keys(ANIM_MAP).length) {
+  console.log('Anh dong se dong bang theo dong ho ao: ' +
+    Object.entries(ANIM_MAP).map(([k, v]) => `${path.basename(k)} (${v.durs.length} khung/${v.total}ms)`).join(', '));
+}
+
 // Đồng hồ ảo — chạy trong MỌI khung (sân khấu + iframe thiệp) trước script của trang.
 // base: "giờ thật" cố định cho cả lượt quay (mọi đoạn giống nhau → đếm ngược không nhảy ở mối nối).
 // Math.random cố định hạt giống → hoa rơi/ngẫu nhiên lặp lại y hệt khi tua lại ở đoạn sau.
 const virtualTime = (base) => `(() => {
+  const ANIM = ${JSON.stringify(ANIM_MAP)};
   if (window.__vt) return;
   let now = 0, tid = 1, rid = 1, rafs = [], seed = 20261020;
   const timers = new Map(), base = ${base}, ODate = Date, RT = window.setTimeout.bind(window);
@@ -111,7 +194,9 @@ const virtualTime = (base) => `(() => {
   window.cancelAnimationFrame = (id) => { rafs = rafs.filter((r) => r.id !== id); };
   const start = new WeakMap();
   const finished = new WeakSet(); // animation WAAPI đã gọi finish() (chỉ 1 lần — xem advance())
+  let bgEls = null, bgScan = 0; // phan tu co anh dong lam CSS background (vd trai tim 320/321)
   window.__vt = {
+    animUrls: Object.values(ANIM).flatMap((a) => a.durs.map((_, i) => '/__anim/' + a.hash + '/f' + String(i + 1).padStart(3, '0') + '.png')),
     sleep: (ms) => new Promise((r) => RT(r, ms)), // chờ theo đồng hồ THẬT (dùng cho script quay)
     paint: () => new Promise((r) => { RAF(() => r()); RT(r, 120); }), // đợi trình duyệt vẽ 1 lần (lúc tua không chụp)
     advance(ms) {
@@ -126,6 +211,51 @@ const virtualTime = (base) => `(() => {
         try { typeof t.fn === 'function' ? t.fn(...t.a) : (0, eval)(t.fn); } catch (e) {}
       }
       now = target;
+      // Step anh dong GIF/WebP theo thoi gian ao: doi src sang khung tinh tuong ung.
+      if (Object.keys(ANIM).length && document.images) {
+        for (const img of document.images) {
+          let key = img.dataset.animKey;
+          if (!key) {
+            let pn = '';
+            try { pn = new URL(img.currentSrc || img.src, location.href).pathname; } catch (e) {}
+            key = Object.keys(ANIM).find((k) => pn === k || pn.endsWith(k)) || '';
+            img.dataset.animKey = key;
+          }
+          if (!key) continue;
+          const a = ANIM[key];
+          let t = a.total > 0 ? now % a.total : 0, idx = 0;
+          while (idx < a.durs.length - 1 && t >= a.durs[idx]) { t -= a.durs[idx]; idx++; }
+          if (img.dataset.animIdx !== String(idx)) {
+            img.dataset.animIdx = String(idx);
+            img.src = '/__anim/' + a.hash + '/f' + String(idx + 1).padStart(3, '0') + '.png';
+          }
+        }
+      }
+      // Step anh dong lam CSS background (khong phai <img>): quet 1 lan cac phan tu
+      // co backgroundImage chua duong dan anh dong, roi doi backgroundImage sang
+      // khung tinh theo thoi gian ao (giu nguyen background-size/position/repeat
+      // tu CSS goc vi chi ghi de longhand background-image).
+      if (Object.keys(ANIM).length && document.querySelectorAll) {
+        if (!bgEls || (bgEls.length === 0 && (++bgScan % 60 === 0))) {
+          bgEls = [];
+          for (const el of document.querySelectorAll('*')) {
+            let bg = '';
+            try { bg = getComputedStyle(el).backgroundImage || ''; } catch (e) {}
+            if (!bg || bg === 'none') continue;
+            const key = Object.keys(ANIM).find((k) => bg.includes(k));
+            if (key) bgEls.push({ el, key });
+          }
+        }
+        for (const { el, key } of bgEls) {
+          const a = ANIM[key];
+          let t = a.total > 0 ? now % a.total : 0, idx = 0;
+          while (idx < a.durs.length - 1 && t >= a.durs[idx]) { t -= a.durs[idx]; idx++; }
+          if (el.dataset.animBgIdx !== String(idx)) {
+            el.dataset.animBgIdx = String(idx);
+            el.style.backgroundImage = 'url("/__anim/' + a.hash + '/f' + String(idx + 1).padStart(3, '0') + '.png")';
+          }
+        }
+      }
       const list = rafs; rafs = [];
       list.forEach((r) => { try { r.fn(now); } catch (e) {} });
       document.getAnimations().forEach((an) => {
@@ -184,7 +314,7 @@ const log = (m) => {
   console.log(line); fs.appendFileSync(path.join(JOB, 'log.txt'), line + '\n');
 };
 const saveState = (st) => fs.writeFileSync(STATE, JSON.stringify(st, null, 2));
-const KEY = require('crypto').createHash('sha1').update(JSON.stringify({ CFG, FPS, HD, GIAY, v: 3 })).digest('hex').slice(0, 12);
+const KEY = require('crypto').createHash('sha1').update(JSON.stringify({ CFG, FPS, HD, GIAY, v: 4 })).digest('hex').slice(0, 12);
 const frameFile = (i) => path.join(FRAMES, `f${String(i).padStart(5, '0')}.jpg`);
 
 const isFont = (u) => u.startsWith('https://fonts.googleapis.com/') || u.startsWith('https://fonts.gstatic.com/');
@@ -286,6 +416,11 @@ async function runSegment(state, from, to) {
         const f = page.frames().find((fr) => fr.url().includes(thiepMark));
         if (f && await f.evaluate((s) => !!document.querySelector(s), CFG.cho || 'body').catch(() => false)) {
           await f.evaluate(() => document.fonts.ready);
+          if (CFG.css) await f.evaluate((css) => { const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st); }, CFG.css).catch(() => {});
+          // Nap san khung tinh anh dong de doi src khong bi cham/nhay khung trang
+          await f.evaluate(() => Promise.race([
+            Promise.all((window.__vt.animUrls || []).map((u) => new Promise((r) => { const im = new Image(); im.onload = im.onerror = r; im.src = u; }))),
+            window.__vt.sleep(8000)])).catch(() => {});
           for (let k = 0; k < 30; k++) await advance(DT); // 1 giây ảo cho trang ổn định
           return f;
         }
