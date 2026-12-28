@@ -28,8 +28,8 @@ Thứ tự: 370 trước → 17 mẫu lỗi/thiếu (191, 190, 372, 238, 369, 12
 | 16 | 324 | Thiệp Cưới Xanh Rêu — Save The Date, Chuyện Tình Chúng Mình | xong HQ | 1080×1920 30fps 9.7Mbps 52s 61MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 17 | 323 | Thiệp Cưới Đỏ Song Hỷ — Cửa Son Long Phụng | xong HQ | 1080×1920 30fps 9.8Mbps 56s 66MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 18 | 322 | Thiệp Cưới Pastel Tím Đào — Ảnh Trái Tim, Bướm Bay | xong HQ | 1080×1920 30fps 9.7Mbps 59s 69MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
-| 19 | 321 | Thiệp Cưới Phong Bì Be — Nút Mở Thiệp Cam Đào | xong HQ + ảnh động | 1080×1920 30fps 10.1Mbps 54,5s 66MB | 2026-12-28 | quay lại đóng băng trái tim CSS background, step 170ms; hero trắng sau mở thiệp (có từ trước); Drive chờ up |
-| 20 | 320 | Thiệp Cưới Romantic — Save The Date Lấp Lánh | xong HQ + ảnh động | 1080×1920 30fps 9.8Mbps 52s 61MB | 2026-12-28 | quay lại đóng băng trái tim CSS background, step 100ms; Drive chờ up |
+| 19 | 321 | Thiệp Cưới Phong Bì Be — Nút Mở Thiệp Cam Đào | xong HQ + ảnh động, chờ user xem thử (chưa đăng) | 1080×1920 30fps 10.0Mbps 58,5s 71MB | 2026-12-28 | sửa kịch bản click #btn22 (trước click #pop10 nên hero/cover trắng), quay lại --hd 2 đóng băng trái tim CSS background step 170ms; cover hero có tên; rút gọn cắt 8,5–20,5s; Drive cũ là bản trắng — chờ up bản mới, không dùng bản Drive cũ |
+| 20 | 320 | Thiệp Cưới Romantic — Save The Date Lấp Lánh | xong HQ + ảnh động | 1080×1920 30fps 9.8Mbps 52s 61MB | 2026-12-28 | quay lại đóng băng trái tim CSS background, step 100ms; cover tạo 28/12 từ frame 3,5s video hiện có (kịch bản không click nên quay.js không tự sinh cover); Drive chờ up |
 | 21 | 319 | Thiệp Cưới Đỏ Phong Bì — Mây Vàng Truyền Thống | xong HQ | 1080×1920 30fps 9.8Mbps 55s 65MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 22 | 340 | Thiệp Sinh Nhật Hồng Vàng Bóng Bay — Birthday | xong HQ | 1080×1920 30fps 9.9Mbps 42s 50MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 23 | 335 | Thiệp Sinh Nhật 25 — Đêm Tiệc Đen Vàng Sang Trọng | xong HQ | 1080×1920 30fps 9.7Mbps 51s 59MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
@@ -74,3 +74,6 @@ Thứ tự: 370 trước → 17 mẫu lỗi/thiếu (191, 190, 372, 238, 369, 12
 | 62 | 239 | Thiệp Liên Hoan Gặp Mặt — Bảng Tin Lớp Học | xong HQ | 1080×1920 30fps 10.0Mbps 55s 66MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
 | 63 | 238 | Thiệp Liên Hoan Gặp Mặt — Cuốn Phim Tuổi Học Trò | xong HQ | 1080×1920 30fps 9.9Mbps 51s 61MB | 2026-12-26 | khung khác 3/3, Drive mới |
 | 64 | 240 | Thiệp Liên Hoan Gặp Mặt — Trang Trọng | xong HQ | 1080×1920 30fps 9.4Mbps 50s 56MB | 2026-12-27 | khung khác 3/3, Drive chờ up |
+
+## Rà soát bộ 3 — 28/12/2026
+64/64 đủ full HQ + thumbnail cover + video ngắn 12s đoạn đẹp. Quay lại 319/335/328 (sửa kịch bản), cover bổ sung 363/340/324/325, cắt lại video ngắn 61 mẫu CRF17. Sổ: bo-3-video-mau.md. Chưa đăng, chưa up Drive.

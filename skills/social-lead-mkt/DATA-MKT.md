@@ -6,7 +6,7 @@ Nguồn: sổ `video-mau-thiep/video-2026-12/danh-sach-video.md` (64 mẫu) ghé
 
 - **Chọn mẫu theo lead:** đọc nhu cầu trong bài đăng (dịp, phong cách, màu, chủ đề, tuổi bé/cung), tra mục "Tra nhanh theo nhu cầu lead" ở cuối file hoặc lọc `lead_keywords`/`style` trong `data-mkt.json`, chọn 1 mẫu khớp nhất. Chỉ gợi mẫu có bằng chứng trong tên/mô tả/tags — không bịa tính năng.
 - **Comment giới thiệu mẫu:** dùng góc comment sẵn (`comment_angle`) làm khung, viết lại cho đúng ngữ cảnh bài; luôn nói rõ "thiệp cưới online / thiệp thôi nôi online / thiệp sinh nhật online / thiệp online", không nói cụt. Comment bài nào tym bài gốc đó luôn. Mọi comment vẫn do chủ shop duyệt trước khi gửi (nguyên tắc SKILL.md).
-- **Đính video vào comment:** chỉ đính khi lead hỏi mẫu/xin review rõ ràng; comment dạo thảo mai giữ chữ, không đính video. Đính **bản rút gọn** (`video_short`, 12 giây đầu, vài MB). Thao tác mở bài/chọn file/upload/gửi trên extension trong Chrome của chủ shop; file local được cấp cho phiên extension, không cần tải về máy chủ shop, không cần Drive.
+- **Đính video vào comment:** chỉ đính khi lead hỏi mẫu/xin review rõ ràng; comment dạo thảo mai giữ chữ, không đính video. Đính **bản rút gọn** (`video_short`, 12s đoạn đẹp, ~3-8MB) kèm **thumbnail** (`video_full.cover_local`) khi hợp. Thao tác mở bài/chọn file/upload/gửi trên extension trong Chrome của chủ shop; file local được cấp cho phiên extension, không cần tải về máy chủ shop, không cần Drive.
 - **Đăng bài/Reel:** dùng **bản full** (`video_full`) + hook caption sẵn (`caption_hook`) làm khung, kèm link preview `https://templexa.vn/preview?id=<id>`.
 - **Drive** chỉ là bản dự phòng/xem trước. Ưu tiên file local trong bộ data này; riêng 347/348/369 trên Drive còn bản cũ hỏng trùng tên — không tìm file theo tên trên Drive, chỉ dùng file local hoặc đúng link Drive ghi ở đây.
 
@@ -15,6 +15,12 @@ Nguồn: sổ `video-mau-thiep/video-2026-12/danh-sach-video.md` (64 mẫu) ghé
 - ✅ **64/64 mẫu đã quay lại chất lượng cao local**: 1080×1920, 30fps, ~9–10Mbps, kiểm khung khác nhau chống đứng hình; bản rút gọn 12s đã cắt lại cho cả 64 mẫu trong `video-mau-thiep/video-2026-12/rut-gon/`.
 - Sổ tiến độ: `video-mau-thiep/video-2026-12/quay-lai-chat-luong-cao.md`.
 - Drive: 370 + 238 đã up bản HQ; 62 mẫu còn lại Drive vẫn là bản cũ, chờ up bản HQ (mỗi file cần thẻ duyệt upload) — ưu tiên file local, không lấy video Drive cũ đi đăng/comment.
+
+## Bộ 3 đủ — rà soát 28/12/2026
+
+- ✅ **64/64 mẫu đủ bộ 3 local**: video full HQ 1080×1920 30fps + thumbnail cover (`video_full.cover_local` trong data-mkt.json) + video ngắn 12s đoạn đẹp CRF17 (`video_short.segment_start_s`/`bitrate_mbps`). Sổ chi tiết: `video-mau-thiep/video-2026-12/bo-3-video-mau.md`.
+- Quay lại full: 319 (hero hiện), 335 (cuộn hết thiệp), 328 (hết đứng Save The Date). Cover bổ sung 363/340/324/325. Video ngắn cắt lại 61 mẫu tránh bìa đứng/đếm ngược 00.
+- Drive vẫn bản cũ cho đa số mẫu — dùng file local, chưa up Drive bản bộ 3.
 
 ## Cưới (21 mẫu)
 
@@ -223,9 +229,9 @@ Nguồn: sổ `video-mau-thiep/video-2026-12/danh-sach-video.md` (64 mẫu) ghé
 - Góc comment giới thiệu: Mẫu thiệp cưới online phong bì be nút cam đào này ấm áp, khung vòm ảnh cưới nhìn rất thanh ạ.
 - Hook caption đăng bài: Phong bì be, điểm cam đào ấm áp 🧡 Thiệp cưới online khung vòm hoa sen.
 - Preview: https://templexa.vn/preview?id=321 · Đường dẫn thiệp: `products/Invitation/Wedding/gen_321_phong-bi-cam-dao/index.html`
-- Video full (đăng bài): `video-mau-thiep/video-2026-12/gen-321-phong-bi-cam-dao.mp4` (68.8MB) · [Drive video](https://drive.google.com/file/d/16naSQYgcfmOlGB3jHEshrinOFpmBoVha/view?usp=drivesdk) · [Drive cover](https://drive.google.com/file/d/1nAvtTrSsrjw2PEEnRRuab0c4xV_OBWj8/view?usp=drivesdk)
-- Video rút gọn (đính comment): `video-mau-thiep/video-2026-12/rut-gon/gen-321-phong-bi-cam-dao-rut-gon.mp4` (4.3MB, 12.0s)
-- Trạng thái video: ✅ HQ 30fps quay lại 28/12/2026 đóng băng trái tim động CSS background (step 170ms); hero trắng sau mở thiệp có từ trước; Drive chờ up bản mới.
+- Video full (đăng bài): `video-mau-thiep/video-2026-12/gen-321-phong-bi-cam-dao.mp4` (74.4MB, 58,5s) · [Drive video](https://drive.google.com/file/d/16naSQYgcfmOlGB3jHEshrinOFpmBoVha/view?usp=drivesdk) · [Drive cover](https://drive.google.com/file/d/1nAvtTrSsrjw2PEEnRRuab0c4xV_OBWj8/view?usp=drivesdk)
+- Video rút gọn (đính comment): `video-mau-thiep/video-2026-12/rut-gon/gen-321-phong-bi-cam-dao-rut-gon.mp4` (5.7MB, 12.0s, cắt đoạn hero 8,5–20,5s)
+- Trạng thái video: 🎬 HQ 30fps quay lại sửa hero 28/12/2026 (click đúng #btn22, cover hero có tên, đóng băng trái tim động CSS background step 170ms) — CHƯA ĐĂNG, chờ user xem thử; Drive cũ là bản hero trắng, không dùng, chờ up bản mới.
 
 ### 320 — Thiệp Cưới Romantic — Save The Date Lấp Lánh
 - Dịp: Cưới · Phong cách/màu/chủ đề: Romantic ngoại cảnh, đom đóm lấp lánh, Save the date, ảnh hình thoi
@@ -236,7 +242,7 @@ Nguồn: sổ `video-mau-thiep/video-2026-12/danh-sach-video.md` (64 mẫu) ghé
 - Preview: https://templexa.vn/preview?id=320 · Đường dẫn thiệp: `products/Invitation/Wedding/gen_320_romantic-save-the-date/index.html`
 - Video full (đăng bài): `video-mau-thiep/video-2026-12/gen-320-romantic-save-the-date.mp4` (63.9MB) · [Drive video](https://drive.google.com/file/d/1AXqUiFX1j7RsKBCpmieysQn_n4D5TGKj/view?usp=drivesdk)
 - Video rút gọn (đính comment): `video-mau-thiep/video-2026-12/rut-gon/gen-320-romantic-save-the-date-rut-gon.mp4` (3.2MB, 12.0s)
-- Trạng thái video: ✅ HQ 30fps quay lại 28/12/2026 đóng băng trái tim động CSS background (step 100ms); Drive chờ up bản mới.
+- Trạng thái video: ✅ HQ 30fps quay lại 28/12/2026 đóng băng trái tim động CSS background (step 100ms); cover `gen-320-romantic-save-the-date-cover.jpg` tạo 28/12 từ frame 3,5s; Drive chờ up bản mới.
 
 ### 319 — Thiệp Cưới Đỏ Phong Bì — Mây Vàng Truyền Thống
 - Dịp: Cưới · Phong cách/màu/chủ đề: Đỏ truyền thống, phong bì kính mờ rút thư mời, mây vàng, chữ Hỷ
