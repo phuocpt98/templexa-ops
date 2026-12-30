@@ -61,10 +61,12 @@ const setMeta = (attr, k, v) => {
     const re = new RegExp(`(<meta\\s+${attr}="${k}"\\s+content=")[^"]*(")`);
     html = re.test(html) ? html.replace(re, `$1${esc(v)}$2`) : html.replace('</head>', `    <meta ${attr}="${k}" content="${esc(v)}">\n</head>`);
 };
+html = html.replace(/[ \t]*<meta[^>]*property="og:url"[^>]*>\n?/g, '');
 html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`);
 setMeta('name', 'description', desc);
 setMeta('property', 'og:title', title); setMeta('property', 'og:description', desc);
-setMeta('property', 'og:image', imgAbs); setMeta('property', 'og:url', url);
+setMeta('property', 'og:image', imgAbs);
+// KHONG set og:url: Messenger lay og:url lam link chuan va cat mat ?ten=&ngay=&gio= khi copy
 setMeta('name', 'twitter:title', title); setMeta('name', 'twitter:description', desc); setMeta('name', 'twitter:image', imgAbs);
 if (!/name="robots"/.test(html)) html = html.replace('<head>', '<head>\n<meta name="robots" content="noindex, nofollow">');
 html = html.replace(/(\.\.\/config\.js)(\?v=[\w-]+)?/, `$1?v=${C.today().replace(/-/g, '')}`);
